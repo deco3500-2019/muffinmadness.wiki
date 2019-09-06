@@ -12,7 +12,7 @@ Global warming is a big issue for everyone that calls Earth home, what not every
 
 The design team is going to follow the Interaction Design Lifecycle Model, as seen in figure 1 below, from the book Interaction design: beyond human-computer interaction by Preece, Rogers and Sharp.[5] Two lifecycle iterations will be carried out throughout the course of the semester, whereas the first iteration will conclude in week 10 and the second iteration in week 12, with a proof of concept presentation at the start of week 13. For every prototype iteration, we will go through the Interaction Design Lifecycle, involving the users on every step to ensure the value and usability of the design. 
 
-![Interaction Design Lifecycle Model](https://raw.githubusercontent.com/deco3500-2019/muffinmadness/master/HCI%20Lifecycle.PNG)
+![Interaction Design Lifecycle Model](https://raw.githubusercontent.com/deco3500-2019/muffinmadness/master/Proposal%20Materials/HCI%20Lifecycle.PNG)
 
 Figure 1: Interaction Design Lifecycle Model [5], p 52
 
@@ -24,44 +24,8 @@ Data collected throughout this project will adhere to the ethical guidelines of 
 This section is a breakdown of key milestones the team expects to complete within the set timeframe of this course, which consists of 15 weeks. As stated previously, this project will follow the Interaction Design Lifecycle Model starting with user research through interviews and diary studies to establish requirements as the initial step of the first lifecycle iteration. After evaluating the prototype in the first lifecycle iteration, the data will enable the team to move into a second lifecycle iteration by forming new requirements. For each lifecycle iteration, the team will document the process and results on the team Github wiki and update relevant code to ensure a steady flow of updates and documentation with the benefits of a reliable repository.
 
 ### Milestones
-![](https://raw.githubusercontent.com/deco3500-2019/muffinmadness/master/Milestones%201.PNG)
-![](https://raw.githubusercontent.com/deco3500-2019/muffinmadness/master/Milestones%202.PNG)
-
-#### 1 - Project Proposal
-Deadline: 06.09.19 - week 7
-
-Details: A proposal considering design opportunities in the chosen domain will be presented with a structured plan on how to explore the design opportunities and team details, including the team members strengths and shortcomings, in addition to a SCORE analysis that reflects on the project as well as the team's ability to go through with the project.
-
-#### 2 - User Research
-Deadline: 15.09.19 - week 8
-
-Details: User research will be conducted aiming to explore how people make food choices, both in terms of sustainability and nutrition, and what factors come into play when people make food decisions. The design team aims to recruit 8+ participants for interviews and 4+ participants for diary studies, looking to recruit students at the University of Queensland to adhere to the ethical approval the team has been given.
-
-#### 3 - First Lifecycle Iteration
-Deadline: 29.09.19 - week 10
-
-Details: The first lifecycle iteration will present and test a low-fidelity prototype that includes a social aspect. This prototype will be designed using the data gathered from milestone 2, which will be created into system requirements. Evaluation of the prototype will consist of single participant prototype testing with observation and a post-prototype interview in addition to a heuristic walkthrough.
-
-#### 4 - Contextual Bibliography
-Deadline: 11.10.19 - week 11
-
-Details: Four bibliographies, one per team member, will be produced, focusing on resources relevant to the end product and the problem space.
-
-#### 5 - Second Lifecycle Iteration
-Deadline: 20.10.19 - week 12
-
-Details: Based on results from the first lifecycle iteration, a second prototype will be produced and tested. Evaluation of the prototype will include a prototype test with observation and post-prototype interview.
-
-#### 6 - Showcase
-Deadline: 21.10.19 - week 13
-
-Details: A proof of concept prototype with additional promotional material will be presented at an expo.
-
-#### 7 - Critical Reflection
-Deadline: 06.11.19 - week 15 (exam week 1)
-
-Details: Four critical reflection papers, one per team member, will be produced to reflect on the domain and project.
-
+![](https://raw.githubusercontent.com/deco3500-2019/muffinmadness/master/Proposal%20Materials/Milestones%201.PNG)
+![](https://raw.githubusercontent.com/deco3500-2019/muffinmadness/master/Proposal%20Materials/Milestones%202.PNG)
 
 
 ## Team:
