@@ -12,7 +12,8 @@ Global warming is a big issue for everyone that calls Earth home, what not every
 
 The design team is going to follow the Interaction Design Lifecycle Model, as seen in figure 1 below, from the book Interaction design: beyond human-computer interaction by Preece, Rogers and Sharp.[5] Two lifecycle iterations will be carried out throughout the course of the semester, whereas the first iteration will conclude in week 10 and the second iteration in week 12, with a proof of concept presentation at the start of week 13. For every prototype iteration, we will go through the Interaction Design Lifecycle, involving the users on every step to ensure the value and usability of the design. 
 
-![Interaction Design Lifecycle Model](https://drive.google.com/file/d/1cPSNAP1FB8IhcY_vON_XDvnXs8wLM5yl/view?usp=sharing)
+![Interaction Design Lifecycle Model](https://raw.githubusercontent.com/deco3500-2019/muffinmadness/master/HCI%20Lifecycle.PNG)
+
 Figure 1: Interaction Design Lifecycle Model [5], p 52
 
 ## Data Retrieval and Analysis:
