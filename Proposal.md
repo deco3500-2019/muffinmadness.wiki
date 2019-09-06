@@ -78,22 +78,22 @@ Shawn is an energetic learner who is interested in attaining new knowledge and i
 
 ## SCORE Analysis:
 In this part, a SCORE analysis will be used to understand and reflect on the situation of our team, so as to know what we must consider to make this project a success, as well as to clarify the specific direction for our future efforts.
-### 1.Strengths
-#### A.Strengths within the team
+### 1. Strengths
+#### A. Strengths within the team
 The design team has a great advantage, both in terms of cultural diversity and variation of skills. All four members have their own complementary strengths, covering aspects such as programming and design. This diversity is helpful in terms of a clear skill-based task division and the knowledge needed to have a strong start of the project. Moreover, all members have explored their respective fields for a certain amount of time and accumulated knowledge, which is beneficial to the overall progress of the project. E.g. at this stage, due to Sigurd and Thomas’ previous experience of having used GitHub, they could share the experience with the other team members during group meetings, which could allow for a quick introduction of the software and ensure a more rapid project progress. What’s more, everyone has shown an eagerness to learn and teach from and to each other, and have the courage to take responsibility and make our team the best it can be.
-#### B.Strengths around the project
+#### B. Strengths around the project
 What our project explores is the proper planning of food to avoid food waste. Because food is so closely related to human life, we have a huge potential target user group. This is beneficial in terms of securing participants for all stages of the process. Secondly, in recent years, the field of sustainable food has been increasingly recognized by the public, so there are many resources available that our project can build on and it shows that the project is relevant to current trends.
 
-### 2.Challenges
-#### A.Challenges within the team
+### 2. Challenges
+#### A. Challenges within the team
 The first challenge we meet is time, we all have heavy academic tasks this semester, so it may prove to be challenging to find free time for face-to-face meetings. Therefore, what we need to do is to continually improve to work on our efficiency as much as possible. In addition,timely communication is key to overcoming or at least diminishing the time barrier. The second challenge is the language problem, while it is not very serious, it remains a challenge since all members are non-native English speakers. It is likely that there will be some improper expressions or grammatical errors when writing. The solution is to let those with more experienced team members act as final checkers and utilize spell-checking software.
-#### B.Challenges around the project
+#### B. Challenges around the project
 First, so far, there are still some aspects that need to be discussed around this project, such as the gap between the theory and practical technical implementation. Secondly, no team member is educated in the field of food or sustainability, which could mean that expert advice must be sought. Third, because food mannerisms are private, there are some limitations in terms of data collection and analysis of the user information as observing people in their home or having them take notes on their own may not provide realistic insight.
 
-### 3.Options
+### 3. Options
 The team has the opportunity to explore the space in depth through user research and look for the specific problem that needs to be solved rather than basing future designs on assumptions. This project has the potential to have several positive impacts on society, including but not limited to, promoting agricultural development, improving health and decreasing carbon emissions. 
 
-### 4.Responses
+### 4. Responses
 Some institutions that need to provide food and pay attention to nutrition, such as kindergartens, nursing homes, school canteens, etc. may show interest in the project and the final design. In the case of commercialisation or publishing, it is possible that supermarkets may want to cooperate with the team or make use of the knowledge to enhance their existing home delivery services. Depending on the solution, the design of the software may also trigger a series of thoughts around other smart home application, furniture or applications, to implement a similar functionality or integrate it to better serve their users. Although, the team sees few negative impacts, some people may be annoyed by a solution that tries to rid them of a lifestyle where they can eat and drink whatever they want.
 
 ## References
