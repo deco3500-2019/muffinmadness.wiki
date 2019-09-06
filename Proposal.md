@@ -24,37 +24,37 @@ This section is a breakdown of key milestones the team expects to complete withi
 
 ## Milestones
 
-### 1 - Project Proposal
+#### 1 - Project Proposal
 Deadline: 06.09.19 - week 7
 
 Details: A proposal considering design opportunities in the chosen domain will be presented with a structured plan on how to explore the design opportunities and team details, including the team members strengths and shortcomings, in addition to a SCORE analysis that reflects on the project as well as the team's ability to go through with the project.
 
-### 2 - User Research
+#### 2 - User Research
 Deadline: 15.09.19 - week 8
 
 Details: User research will be conducted aiming to explore how people make food choices, both in terms of sustainability and nutrition, and what factors come into play when people make food decisions. The design team aims to recruit 8+ participants for interviews and 4+ participants for diary studies, looking to recruit students at the University of Queensland to adhere to the ethical approval the team has been given.
 
-### 3 - First Lifecycle Iteration
+#### 3 - First Lifecycle Iteration
 Deadline: 29.09.19 - week 10
 
 Details: The first lifecycle iteration will present and test a low-fidelity prototype that includes a social aspect. This prototype will be designed using the data gathered from milestone 2, which will be created into system requirements. Evaluation of the prototype will consist of single participant prototype testing with observation and a post-prototype interview in addition to a heuristic walkthrough.
 
-### 4 - Contextual Bibliography
+#### 4 - Contextual Bibliography
 Deadline: 11.10.19 - week 11
 
 Details: Four bibliographies, one per team member, will be produced, focusing on resources relevant to the end product and the problem space.
 
-### 5 - Second Lifecycle Iteration
+#### 5 - Second Lifecycle Iteration
 Deadline: 20.10.19 - week 12
 
 Details: Based on results from the first lifecycle iteration, a second prototype will be produced and tested. Evaluation of the prototype will include a prototype test with observation and post-prototype interview.
 
-### 6 Showcase
+#### 6 - Showcase
 Deadline: 21.10.19 - week 13
 
 Details: A proof of concept prototype with additional promotional material will be presented at an expo.
 
-### 7 - Critical Reflection
+#### 7 - Critical Reflection
 Deadline: 06.11.19 - week 15 (exam week 1)
 
 Details: Four critical reflection papers, one per team member, will be produced to reflect on the domain and project.
