@@ -98,10 +98,18 @@ Some institutions that need to provide food and pay attention to nutrition, such
 
 ## References
 [1] Food and Agriculture Organization of the United Nations, Food wastage footprint: impacts on natural resources: summary report. Rome: FAO, 2013.
+
 [2] Harvard School of Public Health, ‘Sustainability’, The Nutrition Source, 2015. [Online]. Available: https://www.hsph.harvard.edu/nutritionsource/sustainability/. [Accessed: 06-Sep-2019].
+
 [3] A. Aydin, A. Micallef, S. Lovelace, X. Li, V. Cheung, and A. Girouard, “Save the Kiwi:Encouraging Better Food Management through Behaviour Change and Persuasive Design Theories in a Mobile App,” in Proceedings of the 2017 CHI Conference Extended Abstracts on Human Factors in Computing Systems - CHI EA ’17, Denver, Colorado, USA, 2017, pp.2366–2372.
+
 [4] B. Burlingame and S. Dernini, ‘Sustainable diets and biodiversity - Directions and solutions for policy research and action’, in Biodiversity and Sustainable Diets United Against Hunger, Rome, 2010.
+
 [5] J H. Sharp, J. Preece, and Y. Rogers, Interaction Design: Beyond Human-Computer Interaction. Newark, UNITED STATES: John Wiley & Sons, Incorporated, 2019.
+
 [6] G. Farr-Wharton, J. H.-J. Choi, and M. Foth, ‘Food talks back: exploring the role of mobile applications in reducing domestic food wastage’, in Proceedings of the 26th Australian Computer-Human Interaction Conference on Designing Futures the Future of Design - OzCHI ’14, Sydney, New South Wales, Australia, 2014, pp. 352–361.
+
 [7] G. Masset, F. Vieux, and N. Darmon, ‘Which functional unit to identify sustainable foods?’, Public Health Nutr., vol. 18, no. 13, pp. 2488–2497, Sep. 2015.
+
 [8] M. M. Rutten, ‘What economic theory tells us about the impacts of reducing food losses and/or waste: implications for research, policy and practice’, Agric. Food Secur., vol. 2, no. 1, p. 13, Sep. 2013.
+
