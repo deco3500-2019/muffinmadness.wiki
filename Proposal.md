@@ -22,7 +22,7 @@ Data collected throughout this project will adhere to the ethical guidelines of 
 ## Plan of Work:
 This section is a breakdown of key milestones the team expects to complete within the set timeframe of this course, which consists of 15 weeks. As stated previously, this project will follow the Interaction Design Lifecycle Model starting with user research through interviews and diary studies to establish requirements as the initial step of the first lifecycle iteration. After evaluating the prototype in the first lifecycle iteration, the data will enable the team to move into a second lifecycle iteration by forming new requirements. For each lifecycle iteration, the team will document the process and results on the team Github wiki and update relevant code to ensure a steady flow of updates and documentation with the benefits of a reliable repository.
 
-## Milestones
+### Milestones
 
 #### 1 - Project Proposal
 Deadline: 06.09.19 - week 7
