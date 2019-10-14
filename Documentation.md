@@ -12,7 +12,7 @@ As stated in our proposal, Our problem space is using technology to help with fo
 Our goal is to use technology to aid people in their food planning activities so as to achieve the following points
 
 #### Increase Food Literacy
-Through the use of technology, we want to increase the users' food literacy. This knowledge is split into two main domains, Health and Sustainability. We aim to do this by providing information about all ingredients within recipes and teach about them so that the users can understand why they are being used in the recipe, whether this ingredient is healthy and/or sustainable and why this is so.
+Through the use of technology, we want to increase the user's food literacy. This knowledge is split into two main domains, Health and Sustainability. We aim to do this by providing information about all ingredients within recipes and teach about them so that the users can understand why they are being used in the recipe, whether this ingredient is healthy and/or sustainable and why this is so.
 
 ##### Healthy Food
 We want to teach people what lies within the term "Healthy Food". It is our hope that this will help people eat healthier and in turn, become healthier.
@@ -25,22 +25,111 @@ Just as Healthy Food we aim here to teach the users about sustainability, throug
 Finally, through the meal planning function where the user easily can plan an entire weeks meal, we hope to make sure that the users only buy the ingredients they will actually use so as to decrease the food that goes to waste. 
 
 ## Solution
-Our solution is an application that allows users to easily manage their food plan wherever they are at any given time. Due to this fact, the best available solution is a mobile application. The specific functions  needed for the application to be deemed successful are detailed on the next section, process. 
+Our solution is an application that allows users to easily manage their food plan wherever they are at any given time. Due to this fact, the best available solution is a mobile application. The specific functions needed for the application to be deemed successful are detailed in the next section, process. 
 
 # Process:
-## Main Functions
-Preset main functions
-- Meal plan
-  - Self Created
-  - From Influencers
-  - From Community
-- Recipes
-  - Easy to use
-  - Educational
-- Increase Food Literacy
-  - Health
-  - Sustainability
+## Interviews
+### Protocol
 
+**EvaluationID:** User Interview 001
+
+**Aims:** 
+- Understand current food habits
+- What are the barriers that stop people from eating healthy and sustainable
+- What motivates people to eat healthy and sustainable
+
+**Dates:** 11. September to 13. September 2019
+**Creator:** Team Muffin Madness
+**Research Domain:** Sustainable and Healthy Foods
+**Research Question:** How can technology be used to assist in food planning and reduce food waste?
+
+**Preparation Before The Participant Arrives**
+- Prepare the material being used for the user testing session:
+- Consent Forms
+- Observation Notebook
+- Audio recording device
+- Interview Questions Sheet
+- People
+
+**Introduction**
+Before we begin I would like to inform you that you are in control of the data we collect here today. This means that the following interview is completely voluntary and you may withdraw at any time, whether it’s before, during or after the interview. If you wish to withdraw after the interview has concluded, please contact us so that we can have all your data deleted.
+
+[Hand over consent form and information sheet]
+This is a consent form that we need you to sign and this is an information sheet that explains how we are going to treat your data. Before you do so let me first ask you if you are comfortable with us taking an audio recording of today’s interview? Please take your time to read through the sheet and form before you sign and don’t hesitate to ask any questions.
+
+Today we are going to ask you some questions in the field of sustainable and healthy foods. Our goal today is to understand what people’s current habits are and discover the barriers they face and motivations they have. 
+
+
+**Interview**
+How many meals per week do you cook at home?
+- For the meals you don’t cook at home, do you usually go out or order in?
+  - Why do you prefer to order in/going out?
+  - What makes you not want to cook meals at home more often?
+- What kinds of meals do you normally cook at home?
+  - Why do you prefer cooking those types of meals?
+  - How do you plan out these meals?
+    - Why do you choose to plan your meals in this way?
+    - Do you use any technologies when you plan out your meals?
+In your opinion, what is sustainable and healthy food?
+Do you believe your current eating habits are sustainable and healthy?
+- Why (if yes)
+- Why not? (if no)
+What are the biggest barriers that stop you from eating healthier and more sustainable?
+- What makes this a barrier for you?
+What motivates you to eat healthy and sustainable?
+- Why does this motivate you?
+What could motivate you to eat more sustainable and healthy?
+- Why does this not motivate you now?
+
+**Closing**
+That was the last questions I had today, so this is the end of our interview. Thank you very much for spending your time participating.
+
+Before I leave I would like to remind you that this interview is completely voluntary and you may withdraw at any time. I will leave you my contact information in case you have any questions or want to withdraw from the study. If you are not comfortable contacting me directly you can call the number provided on the information sheet.
+
+Thank you for your time and have a pleasant day!
+
+
+### Analysis
+### Results
+#### Affinity Diagrams
+##### Themes
+##### Emotions
+
+## Main Functions
+### Meal plan
+- Weekly plans
+- Editable
+#### Self Created
+- Search Recipes
+- Explore
+#### Professionals
+- Recipes
+- Food Plans
+#### Influencers
+- Recipes
+- Food Plans
+#### Community
+- Recipes
+- Food Plans
+
+### Recipes
+#### Easy to use
+- Videos because people like to use Instagram and Youtube
+- Simple Instuctions
+#### Educational
+- Learn by doing
+- Learn While doing
+- More Information Available
+#### Healthy and Sustainable
+
+### Increasing Food Literacy
+#### Health
+- Ingredient Information
+- Teaching Videos
+
+#### Sustainability
+- Ingredient Information
+- Teaching Videos
 
 ## Users
 ### Defining User Base
