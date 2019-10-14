@@ -25,7 +25,7 @@ Just as Healthy Food we aim here to teach the users about sustainability, throug
 Finally, through the meal planning function where the user easily can plan an entire weeks meal, we hope to make sure that the users only buy the ingredients they will actually use so as to decrease the food that goes to waste. 
 
 ## Solution
-Talk about our proposed solution, not the final product but the basics
+Our solution is an application that allows users to easily manage their food plan wherever they are at any given time. Due to this fact, the best available solution is a mobile application. The specific functions  needed for the application to be deemed successful are detailed on the next section, process. 
 
 # Process:
 ## Main Functions
