@@ -77,7 +77,8 @@ To analyse the data that was collected through the interviews we chose to use Af
 
 **Themes**
 
-_What are themes, and why?_
+We analyzed raw data and wrote simplified answers and bullet points on the post-it notes. Then group them into the following themes:
+Habits, Knowledge, Motivations, Opinions, Pains/barriers and Technology
 
 #### Overview:
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/01%20-%20Categories/Overview.jpg)
@@ -102,7 +103,7 @@ _What are themes, and why?_
 
 ***
 **Emotions**
-_What er emotions and why?_
+After classifying the interview points into themes, we try to find out the feelings that the interviewees want to express or hidden behind. Through sorting and analyzing, the emotions include: Annoyance， Avoiding guity， Carefree/relief， Comfortable， Distaste, Feeling good, Guity, Lazy, Reliability, Safe, Uninspired
 
 #### Overview:
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/02%20-%20Feelings/Overview.jpg)
@@ -116,7 +117,7 @@ _What er emotions and why?_
 #### Carefree/Relief:
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/02%20-%20Feelings/Carefree-Relief.jpg)
 
-#### Comfertable:
+#### Comfortable:
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/02%20-%20Feelings/Comfertable.jpg)
 
 #### Distaste:
