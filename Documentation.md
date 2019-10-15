@@ -72,7 +72,10 @@ _Who did we test on_
 
 # Prototypes
 ## Paper Prototype
-_Summarize what the paper prototype was_
+We created four main screens which could present the overall appearance of the application for the paper prototype. In addition, there is a hard paper shell which could help simulate the scrolling down operation on the phone by inserting and pulling up the paper screens. 
+#### Overall look:
+![](https://imgur.com/WYehtZe.png) 
+![](https://imgur.com/UFRmEFS.png)
 
 ### Results
 _Summarize what we have learned from the paper prototype_
