@@ -141,7 +141,9 @@ After classifying the interview points into themes, we try to find out the feeli
 #### Uninspired:
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/02%20-%20Feelings/Unispired.jpg)
 
-
+#### Established Requirements:
+![](https://imgur.com/Z9XU3gB.jpg)
+![](https://imgur.com/OZ7PqLR.jpg)
 
 ## User Tests
 ### Paper Prototype
@@ -211,6 +213,3 @@ Thank you for your time and have a pleasant day!
 
 ### Results
 _What were the results from our paper prototype?_
-#### Established Requirements:
-![](https://imgur.com/Z9XU3gB.jpg)
-![](https://imgur.com/OZ7PqLR.jpg)
