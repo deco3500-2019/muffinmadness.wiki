@@ -103,7 +103,63 @@ Thank you for your time and have a pleasant day!
 ### Analysis
 #### Affinity Diagrams
 ##### Themes
+**Overview:**
+![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/01%20-%20Categories/Overview.jpg)
+
+**Habits:**
+![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/01%20-%20Categories/Habits.jpg)
+
+**Knowledge:**
+![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/01%20-%20Categories/Knowledge.jpg)
+
+**Motivations:**
+![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/01%20-%20Categories/Motivations.jpg)
+
+**Opinions:**
+![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/01%20-%20Categories/Opinions.jpg)
+
+**Pains/Barriers:**
+![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/01%20-%20Categories/Pains-Barrierns.jpg)
+
+**Technology:**
+![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/01%20-%20Categories/Technology.jpg)
+
 ##### Emotions
+**Overview:**
+![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/02%20-%20Feelings/Overview.jpg)
+
+**Annoyance:**
+![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/02%20-%20Feelings/Annoyance.jpg)
+
+**Avoiding Guilt:**
+![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/02%20-%20Feelings/Avoiding%20Guilt.jpg)
+
+**Carefree/Relief:**
+![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/02%20-%20Feelings/Carefree-Relief.jpg)
+
+**Comfertable:**
+![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/02%20-%20Feelings/Comfertable.jpg)
+
+**Distaste:**
+![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/02%20-%20Feelings/Distaste.jpg)
+
+**Feeling Good:**
+![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/02%20-%20Feelings/Feeling%20Good.jpg)
+
+**Guilty:**
+![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/02%20-%20Feelings/Guilty.jpg)
+
+**Lazy:**
+![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/02%20-%20Feelings/Lazy.jpg)
+
+**Reliability:**
+![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/02%20-%20Feelings/Reliability.jpg)
+
+**Safe:**
+![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/02%20-%20Feelings/Safe.jpg)
+
+**Uninspired:**
+![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/02%20-%20Feelings/Unispired.jpg)
 
 ## Main Functions
 ### Meal plan
