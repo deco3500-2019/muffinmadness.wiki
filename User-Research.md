@@ -366,7 +366,7 @@ Question 6: Do you think you would use this application if it were to be release
 	be cause the user’s were from the wrong target audience or because the app did 
 	not solve their problem. Further testing is required.
 
-####General feedback
+#### General feedback
 
 -One row for each meal type (breakfast, lunch, dinner..)
 
