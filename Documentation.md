@@ -106,6 +106,8 @@ Thank you for your time and have a pleasant day!
 To analyse the data that was collected through the interviews we chose to use Affinity Diagrams to attempt to get as near to identify the participants' motivations and find their emotional reasoning.
 
 **Themes**
+What are themes, and why?
+
 #### Overview:
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/01%20-%20Categories/Overview.jpg)
 
@@ -129,6 +131,8 @@ To analyse the data that was collected through the interviews we chose to use Af
 
 ***
 **Emotions**
+What er emotions and why?
+
 #### Overview:
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/02%20-%20Feelings/Overview.jpg)
 
@@ -166,6 +170,8 @@ To analyse the data that was collected through the interviews we chose to use Af
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/02%20-%20Feelings/Unispired.jpg)
 
 ## Main Functions
+In this section, we present the main features that are essential to the final application, some of the social features won't we functional in the applications and all celebrities are fake, all recipes are created by others and references will be present within the code and at within the references page [https://github.com/deco3500-2019/muffinmadness/wiki/References](here)
+
 ### Meal plan
 - Weekly plans
 - Editable
