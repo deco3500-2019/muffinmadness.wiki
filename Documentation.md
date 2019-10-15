@@ -72,16 +72,23 @@ How many meals per week do you cook at home?
   - How do you plan out these meals?
     - Why do you choose to plan your meals in this way?
     - Do you use any technologies when you plan out your meals?
+
 In your opinion, what is sustainable and healthy food?
+
 Do you believe your current eating habits are sustainable and healthy?
 - Why (if yes)
 - Why not? (if no)
+
 What are the biggest barriers that stop you from eating healthier and more sustainable?
 - What makes this a barrier for you?
+
 What motivates you to eat healthy and sustainable?
 - Why does this motivate you?
+
+
 What could motivate you to eat more sustainable and healthy?
 - Why does this not motivate you now?
+
 
 **Closing**
 That was the last questions I had today, so this is the end of our interview. Thank you very much for spending your time participating.
@@ -190,13 +197,20 @@ Today we are going to ask you to test our paper prototype by performing some tas
 - Find out more information about the different ingredients in today’s dinner
 
 **Post-testing Questions:**
+
 In your opinion what services/features does this application provide?
+
 Did you find the application easy to use?
 - Why?
+
 Did you at any point feel confused or lost?
+
 Do you think a system like this would make it easier for you to plan your meals?
+
 Do think this application could motivate you to eat healthier and more sustainable? 
+
 Do you think you would use this application if it were to be released?
+
 
 
 **Closing**
