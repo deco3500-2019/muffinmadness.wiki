@@ -74,12 +74,33 @@ Due to the ethical restriction provided by the university, we are focusing our r
 # Prototypes
 ## Paper Prototype
 We created four main screens which could present the overall appearance of the application for the paper prototype. In addition, there is a hard paper shell which could help simulate the scrolling down operation on the phone by inserting and pulling up the paper screens. 
-### Main page
-![](https://imgur.com/SXdrHV9.png)
 #### Overall look:
 ![](https://imgur.com/WYehtZe.png) 
 ![](https://imgur.com/UFRmEFS.png)
 
+#### Main page
+- Index display area: It can show the sustainability level and exp gain from the recipe applied, or other index aiming to motivate the users to use this application.
+
+- Search bar: Look for the recipe by searching the key words.
+
+- Today’s meal plan: Recipes for three meal of today with some key features(time, cost, sustainability score, health score) and ingredients’ icons; The ingredients icons link to the “About the ingredients” page; The minus button can change out each recipe; The shopping cart icon can add ingredients to the shopping list.
+
+- Meal plans: Recommendation for the meal plan.
+
+- Recommended dishes: Recommendation for recipes according to users’ preferences.
+
+- Users to follow: View and follow the celebrities to see their meal plan.
+
+#### Meal plan page
+- Index diagram: Visualization of the sustainability and health level for all the meal. 
+
+- Each day’s meal plan : It shows the whole weekly meal plan. Changing recipe and adding to shopping cart functions can be done here as well.
+#### Recipe page
+- Detailed information about each recipe
+- Cooking tutorial
+- Ingredient icons link to the “About the ingredient” page
+#### About the ingredients page
+ - Literacy about the ingredients
 ### Results
 _Summarize what we have learned from the paper prototype_
 
