@@ -29,14 +29,13 @@ Our solution is an application that allows users to easily manage their food pla
 
 # Process:
 ## Interviews
-Summarize what we learned from the interviews
+_Summarize what we learned from the interviews_
 
 ## Main Functions
 In this section, we present the main features that are essential to the final application, some of the social features won't we functional in the applications and all celebrities are fake, all recipes are created by others and references will be present within the code and at within the references page [https://github.com/deco3500-2019/muffinmadness/wiki/References](here)
 
 ### Meal plan
 - Weekly plans
-- Editable
 #### Self Created
 - Search Recipes
 - Explore
@@ -46,19 +45,15 @@ In this section, we present the main features that are essential to the final ap
 #### Influencers
 - Recipes
 - Food Plans
-#### Community
-- Recipes
-- Food Plans
 
 ### Recipes
 #### Easy to use
 - Videos because people like to use Instagram and Youtube
 - Simple Instructions
-#### Educational
+#### Educational (Healthy and Sustainable)
 - Learn by doing
 - Learn While doing
 - More Information Available
-#### Healthy and Sustainable
 
 ### Increasing Food Literacy
 #### Health
@@ -71,16 +66,16 @@ In this section, we present the main features that are essential to the final ap
 
 ## Users
 ### Defining User Base
-Define The Users
+_Define The Users_
 ### The Testers
-Who did we test on
+_Who did we test on_
 
 # Prototypes
 ## Paper Prototype
-### Aims
-### Prototype
+_Summarize what the paper prototype was_
 
 ### Results
+_Summarize what we have learned from the paper prototype_
 
 ## Final Prototype
 ### Aims
