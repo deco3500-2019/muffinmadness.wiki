@@ -151,12 +151,6 @@ Who did we test on
 ## Paper Prototype
 ### Aims
 ### Protocol
-### Prototype
-### Results
-
-## Final Prototype
-### Aims
-### Protocol
 
 **EvaluationID:** User Test 001
 
@@ -220,5 +214,12 @@ Before I leave I would like to remind you that this prototype session is complet
 
 Thank you for your time and have a pleasant day!
 
+
+### Prototype
+### Results
+
+## Final Prototype
+### Aims
+### Protocol
 ### Prototype
 ### Results
