@@ -203,11 +203,14 @@ Do you think you would use this application if it were to be released?
 
 **Closing**
 
-That was the last questions I had today, so this is the end of our testing session. Thank you very much for spending your time participating.
+That was the last question I had today, so this is the end of our testing session. Thank you very much for spending your time participating.
 
 Before I leave I would like to remind you that this prototype session is completely voluntary and you may withdraw at any time. I will leave you my contact information in case you have any questions or want to withdraw from the study. If you are not comfortable contacting me directly you can call the number provided on the information sheet.
 
 Thank you for your time and have a pleasant day!
 
 ### Results
-_What were the results from our paper protoype?_
+_What were the results from our paper prototype?_
+#### Established Requirements:
+![](https://imgur.com/Z9XU3gB.jpg)
+![](https://imgur.com/OZ7PqLR.jpg)
