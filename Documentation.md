@@ -29,7 +29,8 @@ Our solution is an application that allows users to easily manage their food pla
 
 # Process:
 ## Interviews
-_Summarize what we learned from the interviews_
+Interview is a very effective way to obtain data. It allows designers to understand what users think of our concept and the requirements effectively.
+For our project, through interviews, we understand the current food habits of the target users, preliminary understanding of what is the obstacle to the healthy and sustainable diet as well as motivations. Based on the raw data of the interview, we established the user requirements as the basis and benchmark for our further design.
 
 ## Main Functions
 In this section, we present the main features that are essential to the final application, some of the social features won't we functional in the applications and all celebrities are fake, all recipes are created by others and references will be present within the code and at within the references page [https://github.com/deco3500-2019/muffinmadness/wiki/References](here)
