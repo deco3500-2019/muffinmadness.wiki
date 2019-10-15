@@ -69,7 +69,7 @@ In this section, we present the main features that are essential to the final ap
 ### Defining User Base
 Our application is designed for all groups that want to plan the diets in a sustainable way as well as care about healthy lifestyles.
 ### The Testers
-Due to the ethical restriction provided by the university, we’ll be focusing our research on students located on the UQ St Lucia campus, focusing mainly on those who either cook their own dinners or have the potential to do so.  
+Due to the ethical restriction provided by the university, we are focusing our research on students located on the UQ St Lucia campus, mainly on those who either cook their own dinners or have the potential to do so.  
 
 # Prototypes
 ## Paper Prototype
