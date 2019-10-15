@@ -212,4 +212,8 @@ Before I leave I would like to remind you that this prototype session is complet
 Thank you for your time and have a pleasant day!
 
 ### Results
-_What were the results from our paper prototype?_
+- Suggestions
+  - Change landscape view to portrait view: Changing ‘Breakfast, Lunch and Dinner' section to a vertical juxtaposition and the recommended plan to a horizontal slide mode, that will be easier to understand for me.
+  - Add separate data graphs: when sliding the total number of indicators horizontally, individual graphs can be displayed (e.g., separate calorie index, cost index, etc.) 
+  - Personal page: add some functions to the personal page.
+  - Lack of motivation: Rank each program, and when the user reaches a certain level, he or she gets some type of reward.
