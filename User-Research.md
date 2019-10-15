@@ -223,9 +223,8 @@ Thank you for your time and have a pleasant day!
 
 - Confused about the task, not able to complete the task
 
-       Reasoning: A lot of confusion on this task might be due to it being a paper prototype.
-       Colours on the various buttons and a reactive application would give the users hints 
-       towards what is expected of them.
+	Reasoning: A lot of confusion on this task might be due to it being a paper prototype. Colours on the various
+        buttons and a reactive application would give the users hints towards what is expected of them.
 
 Task 2 (Go into today’s lunch recipe and see what you need to do to make the meal):
 - Didnt know that he could scroll sideways
