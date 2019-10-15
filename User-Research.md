@@ -213,79 +213,61 @@ Thank you for your time and have a pleasant day!
 
 ### Results
 #### Task 1 (Change out today's breakfast):
--4s to complete the task
+- 4s to complete the task
 
--Thinks the side-scrolling is for changing the breakfast 
+- Thinks the side-scrolling is for changing the breakfast 
 
--Thinks the minus button is for deleting the meal
+- Thinks the minus button is for deleting the meal
 
--Understood how to change the breakfast, did it in 2 secs
+- Understood how to change the breakfast, did it in 2 secs
 
--Confused about the task, not able to complete the task
+- Confused about the task, not able to complete the task
 
        Reasoning: A lot of confusion on this task might be due to it being a paper prototype.
        Colours on the various buttons and a reactive application would give the users hints 
        towards what is expected of them.
 
 Task 2 (Go into today’s lunch recipe and see what you need to do to make the meal):
--Didnt know that he could scroll sideways
-
--Didnt complete the task.
-
--(Confused about side-scrolling) figured out the could scroll after 5 secs
-
--Did understand how to scroll sideways.
-
--Not able to complete the task, confused.
+- Didnt know that he could scroll sideways
+- Didnt complete the task.
+- (Confused about side-scrolling) figured out the could scroll after 5 secs
+- Did understand how to scroll sideways.
+- Not able to complete the task, confused.
 
 	Reasoning: Users might be confused as this is a paper prototype and this functionality 
 	requires a lot of interactivity and system feedback. Visual cues should be added to guide 
 	the user towards their next action.
 
 Task 3 (Review your meal plan for this week):
--User was confused about the meal plan page and recommended meal plan on the main page. Thought the card on the main page would lead him to the meal plan page.
-
--Did not try to use the buttons on the phone.
-
--Did not know that he could use the buttons on the phone
-
--Thought the main page meal plan led to the meal plan page
-
--Show the diagram on the main page
-
--Asked to see if the button on the phone would lead him to the meal plan
+- User was confused about the meal plan page and recommended meal plan on the main page. Thought the card on the main page would lead him to the meal plan page.
+- Did not try to use the buttons on the phone.
+- Did not know that he could use the buttons on the phone
+- Thought the main page meal plan led to the meal plan page
+- Show the diagram on the main page
+- Asked to see if the button on the phone would lead him to the meal plan
 
 	Reasoning: Changing the wording to “recommended meal plans” instead of “meal 
 	plans” might solve some of the confusion. Making the meal plan page button more 
 	apparent may also prove to help users understand the difference.
 
 Task 4 (Find out more information about the different ingredients in today’s dinner):
--There was no today’s dinner visible in the prototype.
-
--Thought the side scroll on the main page was to see more information on the recipe.
-
--Did not know the ingredient boxes on the main page had any function
-
--Did not know how to get to the ingredients page
-
--Did not know how to get to the ingredients page
-
--Confusing did not complete the task
+- There was no today’s dinner visible in the prototype.
+- Thought the side scroll on the main page was to see more information on the recipe.
+- Did not know the ingredient boxes on the main page had any function
+- Did not know how to get to the ingredients page
+- Did not know how to get to the ingredients page
+- Confusing did not complete the task
 
 	Reasoning: The visuals of the paper prototype does not make it apparent enough that 
 	they are interactive and could be clicked, this needs to be fixed.
 
 Question 1 :In your opinion what services/features does this application provide?
 
--Meal plan variety, recipes, specific information about recipes, healthy food
-
--Cost of food
-
--Recommending recipes, teaching how to cook
-
--Planning meals scientifically, add personal recipes e.g. how to lose fat
-
--To decide what to eat and whether it is healthy
+- Meal plan variety, recipes, specific information about recipes, healthy food
+- Cost of food
+- Recommending recipes, teaching how to cook
+- Planning meals scientifically, add personal recipes e.g. how to lose fat
+- To decide what to eat and whether it is healthy
 
 	Reasoning: There was only one mention of sustainability, did not know what 
 	sustainable means. Make it more clear what sustainable and healthy food is 
@@ -293,13 +275,10 @@ Question 1 :In your opinion what services/features does this application provide
 
 Question 2: Did you find the application easy to use?
 
--Yes (although based on his actions, no) 
-
--Yes
-
--Yes, but too many steps to do things
-
--It could be easier
+- Yes (although based on his actions, no) 
+- Yes
+- Yes, but too many steps to do things
+- It could be easier
 
 	Reasoning: Based on the previous tasks the users did not find it easy to use 
 	even if they say so here. They understood some functionality but not the flow of 
@@ -307,60 +286,44 @@ Question 2: Did you find the application easy to use?
 
 Question 3: Did you at any point feel confused or lost?
 
--Home screen side scroll 
-
--Ingredient icons 
-
--How to get to the meal plan
-
--Which page the user would get to by clicking the middle button on the phone
-
--Confused about side-scrolling
-
--Did not know how to get to the ingredients
-
--Changing meals, go to meal plan and find more information about ingredients
+- Home screen side scroll 
+- Ingredient icons 
+- How to get to the meal plan
+- Which page the user would get to by clicking the middle button on the phone
+- Confused about side-scrolling
+- Did not know how to get to the ingredients
+- Changing meals, go to meal plan and find more information about ingredients
 
 	Reasoning: There is a lot of confusion around how to navigate the application 
 	and how to change out the meal. Further testing into navigation is needed.
 
 Question 4: Do you think a system like this would make it easier for you to plan your meals?
 
--Yes, I think it is
-
--Yes, (more specific information on nutrition per meal)
-
--Yes, but not sure if he would like to keep using it
-
--No much
+- Yes, I think it is
+- Yes, (more specific information on nutrition per meal)
+- Yes, but not sure if he would like to keep using it
+- No much
 
 	Reasoning: This question should have tried to identify the “why” behind the 
 	user’s answers as it did not provide a lot of background.
 
 Question 5:Do think this application could motivate you to eat healthier and more sustainable?
 
--Yes, to eat more healthy
-
--Yes
-
--Will not make a big difference
-
--No, does not care about healthy food
+- Yes, to eat more healthy
+- Yes
+- Will not make a big difference
+- No, does not care about healthy food
 
 	Reasoning: Seemingly there is a divide between people that don’t care and 
 	those who think it is better to have a plan than non at all.
 
 Question 6: Do you think you would use this application if it were to be released?
 
--Yes
-
--Would be nice with filters in the search bar
-
--No, does not care about eating healthy
-
--No
-
--No
+- Yes
+- Would be nice with filters in the search bar
+- No, does not care about eating healthy
+- No
+- No
 
 	Reasoning: Apparently many users did not care about eating healthy. This may 
 	be cause the user’s were from the wrong target audience or because the app did 
@@ -368,21 +331,13 @@ Question 6: Do you think you would use this application if it were to be release
 
 #### General feedback
 
--One row for each meal type (breakfast, lunch, dinner..)
-
--Personalize recipes for each person
-
--Make it more clear how to get to the ingredients page
-
--More specific diagrams by scrolling sideways on the diagram
-
--Motivations for eating healthy and sustainable, e.g. a prize when you reach a certain lvl
-
--More useful for middle-aged population, adults
-
--Share recipes and healthy level (user lvl)
-
-
+- One row for each meal type (breakfast, lunch, dinner..)
+- Personalize recipes for each person
+- Make it more clear how to get to the ingredients page
+- More specific diagrams by scrolling sideways on the diagram
+- Motivations for eating healthy and sustainable, e.g. a prize when you reach a certain lvl
+- More useful for middle-aged population, adults
+- Share recipes and healthy level (user lvl)
 
 
 #### Suggestions
