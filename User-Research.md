@@ -77,7 +77,7 @@ To analyse the data that was collected through the interviews we chose to use Af
 
 **Themes**
 
-What are themes, and why?
+_What are themes, and why?_
 
 #### Overview:
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/01%20-%20Categories/Overview.jpg)
@@ -102,7 +102,7 @@ What are themes, and why?
 
 ***
 **Emotions**
-What er emotions and why?
+_What er emotions and why?_
 
 #### Overview:
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/02%20-%20Feelings/Overview.jpg)
@@ -208,4 +208,5 @@ Before I leave I would like to remind you that this prototype session is complet
 
 Thank you for your time and have a pleasant day!
 
-
+### Results
+_What were the results from our paper protoype?_
