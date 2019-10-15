@@ -69,7 +69,7 @@ In this section, we present the main features that are essential to the final ap
 ### Defining User Base
 _Define The Users_
 ### The Testers
-_Who did we test on_
+Due to the ethical restriction provided by the university, we’ll be focusing our research on students located on the UQ St Lucia campus, focusing mainly on those who either cook their own dinners or have the potential to do so.  
 
 # Prototypes
 ## Paper Prototype
