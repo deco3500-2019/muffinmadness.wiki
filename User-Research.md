@@ -190,8 +190,7 @@ Today we are going to ask you to test our paper prototype by performing some tas
 
 In your opinion what services/features does this application provide?
 
-Did you find the application easy to use?
-- Why?
+Did you find the application easy to use? Why?
 
 Did you at any point feel confused or lost?
 
