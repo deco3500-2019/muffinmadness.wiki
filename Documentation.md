@@ -103,8 +103,17 @@ We created four main screens which could present the overall appearance of the a
  - Literacy about the ingredients
 ### Results
 We tested some main interactions and users' attitudes towards the application, intending to get feedback about the ease of use and rationality about the product. Afer testing, we summarized and analyzed all the operations and opions of the users, and dug out deeper insights as references for the prototype developing.
+
 ## Final Prototype
+
 ### Aims
+
+
+### Scope
+(Write about the scope, what has been  added and why what has been left out and why.)
+
 ### Protocol
+
 ### Prototype
+
 ### Results
