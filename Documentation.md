@@ -1,5 +1,5 @@
 # Promotional Material:
-Poster (link)
+Poster: [https://github.com/deco3500-2019/muffinmadness/tree/master/Promotion%20Material]
 
 # Link to Prototype:
 Link
