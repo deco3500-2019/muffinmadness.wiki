@@ -52,9 +52,10 @@ Based on the team's research into persuasive design and preliminary user researc
 ### Meal Plan Page
 #### Design
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/Low-fi%20prototype/IMG_20191027_124022.jpg)
-The design of the meal plan page has purposefully been designed to be similar to the main page, the main visual differentiator being the graph up top.
+The design of the meal plan page has purposefully been designed to be similar to the main page, the main visual differentiator being the graph up top. This page consists of one row of cards for each day, a graph up top showcasing how sustainable the food plan currently is and the ability to toggle visibility of weekly meal plans.
 
 #### Justifications
+Requirements considered in the design of the meal plan page are as follows: 1, 3, 4, 5, and 11. A list of all established requirements can be viewed by following this link: [User Research, Established Requirements](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#established-requirements).
 
 **Requirement 1 & 3:**
 The justifications for requirement one and three on the meal plan page include the justifications from the main page as the same elements have been used with the same intentions. In addition to this, the graph up top provides an easy low cognitive effort method of understanding whether the user is planning healthy and sustainable meals.
@@ -71,18 +72,29 @@ As with the status bar on the main page, also here, the graph uses persuasive de
 ### Recipe Page
 #### Design
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/Low-fi%20prototype/IMG_20191027_124040.jpg)
-
+The top section of the recipe page is similar to both the meal plan page and the home page as it uses a card-based design. However, the difference being that is has a video background instead of images as the other cards have. Further down on the page there is one section with ingredients listed and one with the steps to follow the recipe.
 
 #### Justifications
+Requirements considered in the design of the recipe page are as follows: 1, 3, 4, 5, and 11. A list of all established requirements can be viewed by following this link: [User Research, Established Requirements](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#established-requirements).
 
-
+This page has been designed according to requirements in a similar fashion to the two previous pages. The only major differences are the video in the background. The video is thought to show a specific step by step walkthrough of the recipe by the chef him- or herself as we found from our preliminary research that users seek out inspiration and meals from online influencers, as given in [User Research, Reliability](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#reliability) and [User Research, Technology](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#technology). As for the textual version of the recipe, it is simply an alternative to the video in case the user is in a situation where watching a video is inappropriate or just to quickly lookup some information.
 
 ### Food Literacy Page
 #### Design
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/Low-fi%20prototype/IMG_20191027_124028.jpg)
-#### Justifications
+The food literacy page consists of two sections, the upper being sustainability and the lower being nutrition. The first element in both rows are videos where the chef him- or herself explains why this meal is sustainable or healthy. The following items are images of each ingredient used in the dish with the text below explaining why it is to be considered sustainable or healthy. 
 
- - Literacy about the ingredients
+#### Justifications
+Requirements considered in the design of the food literacy page are as follows: 1, 3, 4, and 6. A list of all established requirements can be viewed by following this link: [User Research, Established Requirements](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#established-requirements).
+
+**Requirement 1 & 3:**
+In terms of reducing cognitive load, also here we decided to use the same swipe gestures as is present in the rest of the application so that the user easily will know what can be done and what to expect. As with the recipe page, here to the most important content will be explained in a video linking back to how our participants found information, as given in [User Research, Reliability](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#reliability) and [User Research, Technology](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#technology). Moreover, when the user swipes to the side, an image of an ingredient will take the place of the video and the text underneath will change to reflect that ingredient. For simplicity, the page has been divided into two sections, one for sustainability and one for nutrition.
+
+**Requirement 4:**
+As explained above, the video, text and images provide the user with accurate and highly specific information revolving why a specific meal or ingredient is to be considered sustainable and nutritious or not.
+
+**Requirement 6:**
+From our research, we found that there is a lack of food literacy, as given in [User Research, Knowledge](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#knowledge). This has been dealt with through teaching users about food in two different ways, on a dish level and on an ingredient level.
 
 ## Testing
 ## Results
