@@ -4,6 +4,9 @@ Poster: [https://github.com/deco3500-2019/muffinmadness/tree/master/Promotion%20
 # Link to Prototype:
 Link
 
+# Stand-ups:
+https://github.com/deco3500-2019/muffinmadness/wiki/Standups 
+
 # Summary:
 ## Problem Space
 As stated in our proposal, Our problem space is using technology to help with food planning and reducing food waste.
