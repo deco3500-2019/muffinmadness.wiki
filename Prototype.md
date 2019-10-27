@@ -32,7 +32,7 @@ In terms of scope, the paper prototype was set to test whether the design team's
 ## Design & Justifications
 ### Main page
 #### Design
-![](https://github.com/deco3500-2019/muffinmadness/blob/master/Low-fi%20prototype/IMG_20191013_105940.jpg)
+![](https://github.com/deco3500-2019/muffinmadness/blob/master/Low-fi%20prototype/IMG_20191027_124033.jpg)
 The design of the main page consists of three unique elements, the status bar, the search bar and various card types. Whereas the status bar hints towards a gamified element with experience and the user's sustainable impact, the search bar and cards work in tandem to display meals, meal plans and influencers to follow.
 
 #### Justifications
