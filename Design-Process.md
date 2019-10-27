@@ -5,6 +5,7 @@
 
 ## User Research
 
-# Paper Prototype
+# Prototyping
+## Paper Prototype
 
-# Hi-Fi Prototype
+## Hi-Fi Prototype
