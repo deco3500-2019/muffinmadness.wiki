@@ -1,12 +1,12 @@
 # Content
-- Annotated Bibliographies & Pre-prototype User Research
-- Low-fidelity: Paper Prototype
+- [Annotated Bibliographies & Pre-Prototype User Research](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#annotated-bibliographies--pre-prototype-user-research)
+- L[Low-fidelity: Paper Prototype](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#low-fidelity-paper-prototype)
 - Contextual Bibliographies
-- High-fidelity: Code Prototype
+- [High-fidelity: Code Prototype](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#high-fidelity-code-prototype)
 
 # Annotated Bibliographies & Pre-Prototype User Research
 ## Annotated Bibliographies
-https://github.com/deco3500-2019/muffinmadness/wiki/Relevant-Theory
+https://github.com/deco3500-2019/muffinmadness/wiki/Relevant-Theory#annotated-bibliographies
 
 // more to come...
 
@@ -52,6 +52,7 @@ Based on the team's research into persuasive design and preliminary user researc
 
 ### Mealplan Page
 #### Design
+![](https://github.com/deco3500-2019/muffinmadness/blob/master/Low-fi%20prototype/IMG_20191027_124022.jpg)
 #### Justifications
 
 - Index diagram: Visualization of the sustainability and health level for all the meal. 
@@ -60,14 +61,26 @@ Based on the team's research into persuasive design and preliminary user researc
 
 ### Recipe Page
 #### Design
+![](https://github.com/deco3500-2019/muffinmadness/blob/master/Low-fi%20prototype/IMG_20191027_124040.jpg)
+The design of the meal plan page has purposefully been designed to be similar to the main page, the main visual differentiator being the graph up top.
+
 #### Justifications
 
-- Detailed information about each recipe
-- Cooking tutorial
-- Ingredient icons link to the “About the ingredient” page
+**Requirement 1 & 3:**
+The justifications for requirement one and three on the meal plan page include the justifications from the main page as the same elements have been used with the same intentions. In addition to this, the graph up top provides an easy low cognitive effort method of understanding whether the user is planning healthy and sustainable meals.
+
+**Requirement 4:**
+In terms of providing the user with correct and reliable food-related information, the same justifications as the main page apply, in addition to how the information is presented in the chart. To do this, meals sustainability and nutritional values have to be measurable in a quantifiable format.
+
+**Requirement 5:**
+The meal plan page is all about personalisation. All elements shown on this page are unique to one user's preference, although for this prototype they are static assets and placeholders.
+
+**Requirement 11:**
+As with the status bar on the main page, also here, the graph uses persuasive design in terms of showcasing what impact the user's choices have. Although at this stage the graph is static, it will in later iterations be responsive to user actions.
 
 ### Food Literacy Page
 #### Design
+![](https://github.com/deco3500-2019/muffinmadness/blob/master/Low-fi%20prototype/IMG_20191027_124028.jpg)
 #### Justifications
 
  - Literacy about the ingredients
@@ -75,6 +88,8 @@ Based on the team's research into persuasive design and preliminary user researc
 ## Testing
 ## Results
 We tested some main interactions and users' attitudes towards the application, intending to get feedback about the ease of use and rationality about the product. Afer testing, we summarized and analyzed all the operations and opions of the users, and dug out deeper insights as references for the prototype developing.
+
+# Contextual Bibliographies
 
 # High-fidelity: Code Prototype
 ## Scope
