@@ -75,37 +75,7 @@ Our application is designed for all groups that want to plan the diets in a sust
 Due to the ethical restriction provided by the university, we are focusing our research on students located on the UQ St Lucia campus, mainly on those who either cook their own dinners or have the potential to do so.  
 
 # Prototypes
-## Paper Prototype
-We created four main screens which could present the overall appearance of the application for the paper prototype. In addition, there is a hard paper shell which could help simulate the scrolling down operation on the phone by inserting and pulling up the paper screens. 
-#### Overall look:
-![](https://imgur.com/WYehtZe.png) 
-![](https://imgur.com/UFRmEFS.png)
 
-#### Main page
-- Index display area: It can show the sustainability level and exp gain from the recipe applied, or other index aiming to motivate the users to use this application.
-
-- Search bar: Look for the recipe by searching the key words.
-
-- Today’s meal plan: Recipes for three meal of today with some key features(time, cost, sustainability score, health score) and ingredients’ icons; The ingredients icons link to the “About the ingredients” page; The minus button can change out each recipe; The shopping cart icon can add ingredients to the shopping list.
-
-- Meal plans: Recommendation for the meal plan.
-
-- Recommended dishes: Recommendation for recipes according to users’ preferences.
-
-- Users to follow: View and follow the celebrities to see their meal plan.
-
-#### Meal plan page
-- Index diagram: Visualization of the sustainability and health level for all the meal. 
-
-- Each day’s meal plan : It shows the whole weekly meal plan. Changing recipe and adding to shopping cart functions can be done here as well.
-#### Recipe page
-- Detailed information about each recipe
-- Cooking tutorial
-- Ingredient icons link to the “About the ingredient” page
-#### About the ingredients page
- - Literacy about the ingredients
-### Results
-We tested some main interactions and users' attitudes towards the application, intending to get feedback about the ease of use and rationality about the product. Afer testing, we summarized and analyzed all the operations and opions of the users, and dug out deeper insights as references for the prototype developing.
 
 ## Final Prototype
 
