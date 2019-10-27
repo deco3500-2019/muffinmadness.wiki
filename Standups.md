@@ -22,4 +22,4 @@ Sigurd and Thomas have designed the paper prototype and Shaun and Jessica have h
 Shaun and Jessica will conduct user research, thereafter the entire team will analyze the result and decide on changes for the high-fidelity prototype. Sigurd and Thomas will be responsible for coding the prototype while Shaun and Jessica will do the user testing and the editing of the Github Wiki
 
 **What are your concerns:**
-Our major concern is time, we have fallen behind and need to catch up. Luckily both coders have a fair amount of experience so coding the final version should not be a problem although it will be challenging
+Our major concern is time, we have fallen behind and need to catch up. Luckily both coders have a fair amount of experience so coding the final version should not be a problem although it will be challenging. There are some concerns about the content of the application as there should be a fair amount to get a proper feel for it. This is where Lorna told us just to use recipes from online as long as we refernce them, something we now shall do.
