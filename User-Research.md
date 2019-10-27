@@ -158,10 +158,10 @@ This section looks into our first prototype user testing session using the low-f
 **EvaluationID:** User Test 001
 
 **Aims:**
-Find what parts of the prototype are functioning as intended
-Find whether users find some features missing or lacking
-Find whether users believe the application could change their behaviour
-Find whether the application (in its current form) is desirable
+- Find what parts of the prototype are functioning as intended
+- Find whether users find some features missing or lacking
+- Find whether users believe the application could change their behaviour
+- Find whether the application (in its current form) is desirable
 
 **Dates: **08.October to 13. October 2019
 
@@ -220,7 +220,23 @@ Thank you for your time and have a pleasant day!
 
 
 #### Justifications leading up to High-fidelity Prototype
+Users might be confused as this is a paper prototype and this functionality requires a lot of interactivity and system feedback. Visual cues should be added to guide the user towards their next action.
 
+Changing the wording to “recommended meal plans” instead of “meal plans” might solve some of the confusion. Making the meal plan page button more apparent may also prove to help users understand the difference.
+
+The visuals of the paper prototype does not make it apparent enough that they are interactive and could be clicked, this needs to be fixed.
+
+There was only one mention of sustainability, did not know what sustainable means. Make it more clear what sustainable and healthy food is when they download the app.
+
+Based on the previous tasks the users did not find it easy to use even if they say so here. They understood some functionality but not the flow of the application. Further testing is needed.
+
+There is a lot of confusion around how to navigate the application and how to change out the meal. Further testing into navigation is needed.
+
+This question should have tried to identify the “why” behind the user’s answers as it did not provide a lot of background.
+
+Seemingly there is a divide between people that don’t care and those who think it is better to have a plan than non at all.
+
+Apparently many users did not care about eating healthy. This may be cause the user’s were from the wrong target audience or because the app did not solve their problem. Further testing is required.
 
 
 ### High-fidelity: Code Prototype
