@@ -16,6 +16,14 @@ For this project, we followed an HCI process that focuses on user-centred design
 ## Limitations
 For the purposes of this project, there are two major limitations, Sustainability and Health data and Including a dynamic functional social element. In this project, we will not include accurate sustainability and health data as we do not have the knowledge required to include this properly. We will, however, include placeholder data with basic information on what elements can make a specific food healthy and sustainable. In addition to this, we will assign values to the different recipes in the application, but again this will not be accurate data but is there to simulate what the final product would look like and give an indication of the functionality. For the social element, we will include static elements that give perceived functionality but will not change much in term of content on in the application. This is done due to the time needed to implement it and because full functionality is not needed to give a good indication of how the final product would work, in other words, function as a proof of concept. 
 
+- Shopping cart
+- Inventory
+- Multi-User
+- Eating out feature
+- More social features
+- Your impact based on friends and/or other users
+
+
 ## How Ideas Evolved
 During the initial stage of this project, the different group members read and compare the different proposals and together chose a problem space by combining certain elements from the two different problem spaces. Throughout the rest of the project, we adjusted our requirements and designs based on user testing and feedback. The overall project aims and goals have stayed the same throughout the project as no data has suggested the need for change. For more detail about the specific changes to the prototypes and their justifications see, [Low-fidelity: Paper Prototype](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#low-fidelity-paper-prototype) and [High-fidelity: Code Prototype](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#high-fidelity-code-prototype)
 
