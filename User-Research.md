@@ -1,9 +1,13 @@
-## Interviews
-and stuff
-### Protocol
+# Content
+[Preliminary Research](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#preliminary-research)
+- [Prototcol](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#protocol)
+- [Analysis](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#analysis)
+[User Tests](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#user-tests)
+- [Low-fidelity: Paper Prototype](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#paper-prototype)
+- [High-fidelity: Code prototype](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#code-prototype)
 
-Helloooooo
-
+# Prelimenary Research
+## Interview Protocol
 **EvaluationID:** User Interview 001
 
 **Aims:** 
@@ -71,86 +75,84 @@ Before I leave I would like to remind you that this interview is completely volu
 
 Thank you for your time and have a pleasant day!
 
-
-### Results
-
-### Analysis
-#### Affinity Diagrams
-To analyse the data that was collected through the interviews we chose to use Affinity Diagrams to attempt to get as near to identify the participants' motivations and find their emotional reasoning.
+## Analysis
+### Affinity Diagrams
+To analyse our findings, the team chose to utilise an affinity map to establish a quick overview of the data. Our process was to first sort data points by patterns, such as pains, barriers, and habits, followed by re-organising the data by human emotions to understand the fundamental feelings behind them.
 
 **Themes**
+From using the affinity diagram method we established two sets of themes and outliers, the first set of themes being: Habits, Knowledge, Motivations, Opinions, Pains/Barriers, and Technology, and the second set of themes being: Annoyance, Avoiding Guilt, Carefree/Relief, Comfortable, Distaste, Feeling Good, Guilty, Lazy, Reliability, Safe, and Uninspired.
 
-We analyzed raw data and wrote simplified answers and bullet points on the post-it notes. Then group them into the following themes:
-Habits, Knowledge, Motivations, Opinions, Pains/barriers and Technology
-
-#### Overview:
+#### First Set of Themes
+**Overview:**
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/01%20-%20Categories/Overview.jpg)
 
-#### Habits:
+**Habits:**
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/01%20-%20Categories/Habits.jpg)
 
-#### Knowledge:
+**Knowledge:**
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/01%20-%20Categories/Knowledge.jpg)
 
-#### Motivations:
+**Motivations:**
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/01%20-%20Categories/Motivations.jpg)
 
-#### Opinions:
+**Opinions:**
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/01%20-%20Categories/Opinions.jpg)
 
-#### Pains/Barriers:
+**Pains/Barriers:**
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/01%20-%20Categories/Pains-Barrierns.jpg)
 
-#### Technology:
+**Technology:**
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/01%20-%20Categories/Technology.jpg)
 
-***
-**Emotions**
-After classifying the interview points into themes, we try to find out the feelings that the interviewees want to express or hidden behind. Through sorting and analyzing, the emotions include: Annoyance， Avoiding guity， Carefree/relief， Comfortable， Distaste, Feeling good, Guity, Lazy, Reliability, Safe, Uninspired
 
-#### Overview:
+#### Second Set of Themes
+**Overview:**
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/02%20-%20Feelings/Overview.jpg)
 
-#### Annoyance:
+**Annoyance:**
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/02%20-%20Feelings/Annoyance.jpg)
 
-#### Avoiding Guilt:
+**Avoiding Guilt:**
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/02%20-%20Feelings/Avoiding%20Guilt.jpg)
 
-#### Carefree/Relief:
+**Carefree/Relief:**
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/02%20-%20Feelings/Carefree-Relief.jpg)
 
-#### Comfortable:
+**Comfortable:**
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/02%20-%20Feelings/Comfertable.jpg)
 
-#### Distaste:
+**Distaste:**
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/02%20-%20Feelings/Distaste.jpg)
 
-#### Feeling Good:
+**Feeling Good:**
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/02%20-%20Feelings/Feeling%20Good.jpg)
 
-#### Guilty:
+**Guilty:**
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/02%20-%20Feelings/Guilty.jpg)
 
-#### Lazy:
+**Lazy:**
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/02%20-%20Feelings/Lazy.jpg)
 
-#### Reliability:
+**Reliability:**
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/02%20-%20Feelings/Reliability.jpg)
 
-#### Safe:
+**Safe:**
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/02%20-%20Feelings/Safe.jpg)
 
-#### Uninspired:
+**Uninspired:**
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/Affinity%20Map/02%20-%20Feelings/Unispired.jpg)
 
-#### Established Requirements:
+### Established Requirements:
+In the table below, each row gives justifications for that particular requirement, what data the requirement is based on and where it can be found in the affinity diagram. As for requirement priority, this was mainly based on how often similar answers occurred in our findings as well as what the designers deem to be the core vision of the solution.
+
 ![](https://imgur.com/Z9XU3gB.jpg)
 ![](https://imgur.com/OZ7PqLR.jpg)
 
 ## User Tests
 ### Paper Prototype
-### Protocol
+This section looks into our first prototype user testing session using the low-fidelity paper prototype. [Read more](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#low-fidelity-paper-prototype) about the reasoning, design and justifications of the paper prototype.
+
+#### Protocol
 **EvaluationID:** User Test 001
 
 **Aims:**
@@ -204,7 +206,6 @@ Do think this application could motivate you to eat healthier and more sustainab
 Do you think you would use this application if it were to be released?
 
 
-
 **Closing**
 
 That was the last question I had today, so this is the end of our testing session. Thank you very much for spending your time participating.
@@ -213,7 +214,7 @@ Before I leave I would like to remind you that this prototype session is complet
 
 Thank you for your time and have a pleasant day!
 
-### Results
+#### Results
 #### Task 1 (Change out today's breakfast):
 - 4s to complete the task
 
