@@ -6,10 +6,11 @@
 
 ## Limitations
 
-## [How it has Evolved](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype)
+## How Ideas Evolved
+During the initial stage of this project, the different group members read and compare the different proposals and together chose a problem space by combining certain elements from the two different problem spaces. Throughout the rest of the project, we adjusted our requirements and designs based on user testing and feedback. The overall project aims and goals have stayed the same throughout the project as no data has suggested the need for change. For more detail about the specific changes to the prototypes and their justifications see, [Low-fidelity: Paper Prototype](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#low-fidelity-paper-prototype) and [High-fidelity: Code Prototype](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#high-fidelity-code-prototype)
 
-## [Relevant Theory](https://github.com/deco3500-2019/muffinmadness/wiki/Relevant-Theory)
-Most of the theory used within the project has been derived from the different bibliographies made for this course. The different papers have given us different insights into how best to develop and design our application. For more in-depth information click the link above.
+## Relevant Theory
+Most of the theory used within the project has been derived from the different bibliographies made for this course. The different papers have given us different insights into how best to develop and design our application, as given in [Relevant Theory](https://github.com/deco3500-2019/muffinmadness/wiki/Relevant-Theory)
 
 ## Who did What
 For the first part of this project all tasks were evenly divided among the members, all user research, designing of prototypes and evaluation was done in group meetings or split among group members during tim in-between meetings. After this initial stage, the tasks were divided differently although the different members were included in all work through giving feedback and advice. 
