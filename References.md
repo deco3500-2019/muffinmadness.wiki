@@ -2,7 +2,7 @@
 ## Content
 - [Recipes](https://github.com/deco3500-2019/muffinmadness/wiki/References#recipes)
 - [Media](https://github.com/deco3500-2019/muffinmadness/wiki/References#media)
-- 
+- [Code](https://github.com/deco3500-2019/muffinmadness/wiki/References#code)
 - [Poster](https://github.com/deco3500-2019/muffinmadness/wiki/References#poster)
 
 ## Recipes:
