@@ -1,5 +1,10 @@
 # Welcome to the Muffin Madness Wiki!
 
+## Links to High-fidelity Prototype & Tradeshow Material
+**Link to Working Prototype:* https://muffin-madness.firebaseapp.com/
+**Link to Source Code:** https://github.com/deco3500-2019/muffinmadness
+**Link to Promotional Material:** https://github.com/deco3500-2019/muffinmadness/tree/master/Promotion%20Material
+
 ## Problem Space
 As stated in our [proposal](https://github.com/deco3500-2019/muffinmadness/wiki/Proposal#domainproblem-space), our problem space is using technology to help with food planning and reducing food waste and thereby changing peoples behaviour to eat healthier and more environmentally sustainable.
 
