@@ -3,7 +3,7 @@
 ## Problem Space
 As stated in our [proposal](https://github.com/deco3500-2019/muffinmadness/wiki/Proposal#domainproblem-space), our problem space is using technology to help with food planning and reducing food waste and thereby changing peoples behaviour to eat healthier and more environmentally sustainable.
 
-## [Design Process](https://github.com/deco3500-2019/muffinmadness/wiki/Design-Process)
+## Design Process
 For this project, we followed an HCI process that focuses on user-centred design using an iterative process. To create this project we have gone through several different stages before ending on a proof of concept high fidelity prototype. We started with [identifying and analyzing previous work](https://github.com/deco3500-2019/muffinmadness/wiki/Design-Process#previous-works) done within the field using that as a foundation for our own project. Thereafter, we conducted our own [user research](https://github.com/deco3500-2019/muffinmadness/wiki/Design-Process#user-research) to find what users require in the application followed by an [iterative prototyping process](https://github.com/deco3500-2019/muffinmadness/wiki/Design-Process#prototyping).
 
 ## Limitations
