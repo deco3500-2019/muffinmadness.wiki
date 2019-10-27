@@ -222,7 +222,10 @@ Thank you for your time and have a pleasant day!
 #### Justifications leading up to High-fidelity Prototype
 
 
+
 ### High-fidelity: Code Prototype
+This section looks into our second prototype user testing session using the high-fidelity code prototype. [Read more](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#high-fidelity-code-prototype) about the reasoning, design and justifications of the paper prototype.
+
 #### Protocol
 **EvaluationID:** User Test 002
 
