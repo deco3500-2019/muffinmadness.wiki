@@ -151,7 +151,7 @@ In the table below, each row gives justifications for that particular requiremen
 ![](https://imgur.com/OZ7PqLR.jpg)
 
 ## User Tests
-### Paper Prototype
+### Low-fidelity: Paper Prototype
 This section looks into our first prototype user testing session using the low-fidelity paper prototype. [Read more](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#low-fidelity-paper-prototype) about the reasoning, design and justifications of the paper prototype.
 
 #### Protocol
@@ -217,3 +217,72 @@ Before I leave I would like to remind you that this prototype session is complet
 Thank you for your time and have a pleasant day!
 
 #### Results
+
+
+#### Justifications leading up to High-fidelity Prototype
+
+
+### High-fidelity: Code Prototype
+#### Protocol
+**EvaluationID:** User Test 002
+
+**Aims:**
+Find what parts of the prototype are functioning as intended
+Find whether users find some features missing or lacking
+Find whether users believe the application could change their behaviour
+Find whether the application (in its current form) is desirable
+
+**Dates:** 08.October to 13. October 2019
+**Creator:** Team Muffin Madness
+**Research Domain:** Sustainable and Healthy Foods
+**Research Question:** How can technology be used to assist in food planning and reduce food waste?
+
+**Prepare the material being used for the user testing session:**
+Consent Forms
+Observation Notebook
+Audio recording device
+Interview Questions Sheet
+People
+
+**Introduction**
+Before we begin I would like to inform you that you are in control of the data we collect here today. This means that the following prototype session is completely voluntary and you may withdraw at any time, whether it’s before, during or after the interview. If you wish to withdraw after the prototype session has concluded, please contact us so that we can have all your data deleted.
+
+[Hand over consent form and information sheet] 
+This is a consent form that we need you to sign and this is an information sheet that explains how we are going to treat your data. Before you do so let me first ask you if you are comfortable with us taking an audio recording of today’s prototype session? Please take your time to read through the sheet and form before you sign and don’t hesitate to ask any questions.
+
+Today we are going to ask you to test our prototype by performing some tasks set by us. Our goal today is to see whether you think you could find this application helpful, useful and receive any other feedback that you have.
+
+**Tasks (Think-Aloud, take notes on what they are saying and doing):**
+Navigate the application freely
+Change out today’s breakfast
+Go into your current meal plan
+Find out how you could improve your score
+Follow Rachel Ray’s meal plan
+Learn more about the ingredients in today’s lunch
+
+**Post-testing Questions:**
+Can you tell me what this application is for?
+Were there any places you felt confused when using the app?
+Do you believe that this application could make eating healthy and sustainable easier?
+Did you learn anything about the food from using this application?
+
+
+**Closing**
+That was the last questions I had today, so this is the end of our testing session. Thank you very much for spending your time participating.
+
+Before I leave I would like to remind you that this prototype session is completely voluntary and you may withdraw at any time. I will leave you my contact information in case you have any questions or want to withdraw from the study. If you are not comfortable contacting me directly you can call the number provided on the information sheet.
+
+Thank you for your time and have a pleasant day!
+
+
+#### Results
+**Q1:** All the participants grasped the Health aspect of the application, however, nobody seemed to understand the Sustainability part of the application. One user picked up on the fact that the application tries to teach users about food and increase food literacy
+
+**Q2:** The different participants had different points of confusion. The first confusion was the “level 2” on the top of the main page, one participant was unsure what this represented and what it meant functionality wise. The second confusion was linked to the icons on the recipes, some participants did not understand what the leaf symbol was for and most users thought the heart symbol was related to the number of likes or the users' score, not the health rating of the meal. The last confusion was more observation then a confusion, one user said that he/she would not have known that ingredients were clickable if he/she was not told that it was clickable.
+
+**Q3:** All participants said they believed that the application could improve their health. Some said it was purely through the rating system whilst others stated that the application could make them eat more regular and eat proper meals.
+
+**Q4:** All participants said they learned something from using the app, most said they just learned that eating healthy is good, it is unlikely that they were unaware of this fact and therefore more likely that they were simply reminded of the fact, or that they felt a pressure to answer, we can’t be sure. One user also said that he/she did not believe that they would actively go in and read about a recipes sustainability and health information but may go read it if they had to wait during cooking.
+
+#### Justifications leading up to Future Work
+
