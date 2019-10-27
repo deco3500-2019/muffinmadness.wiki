@@ -1,4 +1,9 @@
 # References
+## Content
+- [Recipes](https://github.com/deco3500-2019/muffinmadness/wiki/References#recipes)
+- [Media](https://github.com/deco3500-2019/muffinmadness/wiki/References#media)
+- 
+- [Poster](https://github.com/deco3500-2019/muffinmadness/wiki/References#poster)
 
 ## Recipes:
 [1] taste, ‘All-in vegetarian chilli’, taste au. [Online]. Available: https://www.taste.com.au/recipes/vegetarian-chilli/b1b06137-3ab1-4cbc-be1d-37ceef0528c3?r=recipes/lunchrecipes&c=0fa1cf4f-809b-4ee7-88a0-72da8e8543a4/Lunch%20recipes. [Accessed: 21-Oct-2019].
@@ -295,7 +300,8 @@
 [146] cloudinary, ‘yg-37062.jpg (600×400)’. [Online]. Available: https://res.cloudinary.com/yourgrocer/image/upload/c_limit,f_auto,h_600,w_600/yg-37062.jpg. [Accessed: 21-Oct-2019].
 
 [147] balidirectstore, ‘yoghurt-bali-alm-bali-direct-store-480.jpg (486×486)’. [Online]. Available: https://balidirectstore.com/app/uploads/2017/11/yoghurt-bali-alm-bali-direct-store-480.jpg. [Accessed: 21-Oct-2019].
-Code
+
+## Code
 [148] chart.js, ‘Chart.js | Open source HTML5 Charts for your website’. [Online]. Available: https://www.chartjs.org/. [Accessed: 21-Oct-2019].
 
 [149] Material Design. ‘Icons’ [Online]. https://material.io/resources/icons/?style=baseline [Accessed: 21-Oct-2019].
