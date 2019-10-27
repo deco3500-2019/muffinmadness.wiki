@@ -4,8 +4,8 @@
 - [Analysis](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#analysis)
 
 [User Tests](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#user-tests)
-- [Low-fidelity: Paper Prototype](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#paper-prototype)
-- [High-fidelity: Code prototype](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#code-prototype)
+- [Low-fidelity: Paper Prototype](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#low-fidelity-paper-prototype)
+- [High-fidelity: Code prototype](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#high-fidelity-code-prototype)
 
 # Prelimenary Research
 ## Interview Protocol
