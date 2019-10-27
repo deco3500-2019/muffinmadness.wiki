@@ -1,3 +1,7 @@
+# Content
+- [Week 9](https://github.com/deco3500-2019/muffinmadness/wiki/Standups#week-9)
+- [Week 11](https://github.com/deco3500-2019/muffinmadness/wiki/Standups#week-11)
+
 # Week 9
 **What has been done:**
 Before this weeks stand-up, we have conducted user interviews and analyzed them. After the analysis, we created the application requirements to determine what features the application needs and the form it should take. After this, all members created their own version of the application in the form of a paper prototype. We then through a group meeting decided what designs to combine for our first paper prototype. We have not finished making it yet but aim to finish creating and testing it before the next stand-up
