@@ -32,10 +32,11 @@ In terms of scope, the paper prototype was set to test whether the design team's
 ## Design & Justifications
 ### Main page
 #### Design
+![](https://github.com/deco3500-2019/muffinmadness/blob/master/Low-fi%20prototype/IMG_20191013_105940.jpg)
 The design of the main page consists of three unique elements, the status bar, the search bar and various card types. Whereas the status bar hints towards a gamified element with experience and the user's sustainable impact, the search bar and cards work in tandem to display meals, meal plans and influencers to follow.
 
 #### Justifications
-Requirements considered in the design of the main page are as follows: 1, 3, 4, 5, and 11. A list of all established requirements can be viewed by following [this link](as given in [User Research, Established Requirements](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research)).
+Requirements considered in the design of the main page are as follows: 1, 3, 4, 5, and 11. A list of all established requirements can be viewed by follow this link: [User Research, Established Requirements](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research).
 
 **Requirement 1 & 3:**
 In terms of reducing the mental effort required to use the application, we determined to use a card-based system, both to ensure similarity in terms of functionality to other well-known applications such as streaming websites and to make it feel natural to use a phone as it uses tap- and swipe gestures. Moreover, icons used have been picked to be easily recognisable, requiring little effort to understand what action it should perform. The design team tries to make the application look trustworthy through sleek professional design and the use of influencers as trusted sources of information.
