@@ -1,4 +1,4 @@
-# Welcome to the Muffin Madness wiki!
+# Welcome to the Muffin Madness Wiki!
 
 ## Problem Space
 As stated in our [proposal](https://github.com/deco3500-2019/muffinmadness/wiki/Proposal#domainproblem-space), our problem space is using technology to help with food planning and reducing food waste and thereby changing peoples behaviour to eat healthier and more environmentally sustainable.
