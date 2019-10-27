@@ -1,8 +1,10 @@
 # Promotional Material:
 Poster: [https://github.com/deco3500-2019/muffinmadness/tree/master/Promotion%20Material]()
 
-# Link to Prototype:
-Link
+# Prototype:
+**Link to Working Prototype:** https://muffin-madness.firebaseapp.com/
+
+**Link to Source Code:** https://github.com/deco3500-2019/muffinmadness
 
 # Stand-ups:
 https://github.com/deco3500-2019/muffinmadness/wiki/Standups 
