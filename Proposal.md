@@ -1,3 +1,11 @@
+## Content
+- [Introduction](https://github.com/deco3500-2019/muffinmadness/wiki/Proposal#introduction)
+- [Domain/Problem Space](https://github.com/deco3500-2019/muffinmadness/wiki/Proposal#domainproblem-space)
+- [Design Opportunity / Concept:](https://github.com/deco3500-2019/muffinmadness/wiki/Proposal#design-opportunity--concept)
+- [Data Retrieval and Analysis:](https://github.com/deco3500-2019/muffinmadness/wiki/Proposal#data-retrieval-and-analysis)
+- [Plan of Work:](https://github.com/deco3500-2019/muffinmadness/wiki/Proposal#data-retrieval-and-analysis)
+- [Team:](https://github.com/deco3500-2019/muffinmadness/wiki/Proposal#team)
+
 ## Introduction:
 Through this project, the design team aims to explore how technology can be applied to assist in food planning and food waste reduction. Given that most of us prefer the path of least resistance, it can be difficult for people to actively reduce waste if it proves to be a less convenient alternative. The design team believes that reducing the cognitive load of planning and eating healthy and sustainable food can greatly impact people's motivation to do so. This project will explore people’s food habits and needs through a variety of user research methods followed by prototype testing of a proposed technological solution.
 
