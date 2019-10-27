@@ -1,10 +1,13 @@
 # Welcome to the Muffin Madness wiki!
 
 ## Problem Space
+As stated in our [proposal](https://github.com/deco3500-2019/muffinmadness/wiki/Proposal#domainproblem-space), our problem space is using technology to help with food planning and reducing food waste and thereby changing peoples behaviour to eat healthier and more environmentally sustainable.
 
 ## [Design Process](https://github.com/deco3500-2019/muffinmadness/wiki/Design-Process)
 
+
 ## Limitations
+
 
 ## How Ideas Evolved
 During the initial stage of this project, the different group members read and compare the different proposals and together chose a problem space by combining certain elements from the two different problem spaces. Throughout the rest of the project, we adjusted our requirements and designs based on user testing and feedback. The overall project aims and goals have stayed the same throughout the project as no data has suggested the need for change. For more detail about the specific changes to the prototypes and their justifications see, [Low-fidelity: Paper Prototype](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#low-fidelity-paper-prototype) and [High-fidelity: Code Prototype](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#high-fidelity-code-prototype)
