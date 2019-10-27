@@ -32,34 +32,47 @@ In terms of scope, the paper prototype was set to test whether the design team's
 ## Design & Justifications
 ### Main page
 #### Design
+The design of the main page consists of three unique elements, the status bar, the search bar and various card types. Whereas the status bar hints towards a gamified element with experience and the user's sustainable impact, the search bar and cards work in tandem to display meals, meal plans and influencers to follow.
 
 #### Justifications
+Requirements considered in the design of the main page are as follows: 1, 3, 4, 5, and 11. A list of all established requirements can be viewed by following [this link](as given in [User Research, Established Requirements](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research)).
 
-- Index display area: It can show the sustainability level and exp gain from the recipe applied, or other index aiming to motivate the users to use this application.
+**Requirement 1 & 3:**
+In terms of reducing the mental effort required to use the application, we determined to use a card-based system, both to ensure similarity in terms of functionality to other well-known applications such as streaming websites and to make it feel natural to use a phone as it uses tap- and swipe gestures. Moreover, icons used have been picked to be easily recognisable, requiring little effort to understand what action it should perform. The design team tries to make the application look trustworthy through sleek professional design and the use of influencers as trusted sources of information.
 
-- Search bar: Look for the recipe by searching the key words.
+**Requirement 4:**
+As for correct and reliable information about healthy and sustainable food; this is something few API's can offer, particularly as calculating what sustainable food is can be rather difficult and can be different based on location and how available certain foods are. Therefore, we decided to use placeholders for this information, presenting it as reliable and correct information, but acknowledge that experts on sustainable and healthy food would have to be acquired to make this functionality as intended. One intended way of doing so is to have recognised chefs create basic sustainable and healthy recipes in combination with an algorithm that calculates these factors based on food availability.
 
-- Today’s meal plan: Recipes for three meal of today with some key features(time, cost, sustainability score, health score) and ingredients’ icons; The ingredients icons link to the “About the ingredients” page; The minus button can change out each recipe; The shopping cart icon can add ingredients to the shopping list.
+**Requirement 5:**
+As for the paper prototype, personalised content has only been included as static assets. The personalisation on the home page comes through a user-centred daily meal plan, suggested meals based on influencers they follow as well as what ingredients they have planned to purchase and what they currently have in their house. Moreover, the status bar provides personalisation in terms of levels and the user's specific sustainable impact.
 
-- Meal plans: Recommendation for the meal plan.
+**Requirement 11:**
+Based on the team's research into persuasive design and preliminary user research, we decided to implement a gamification element to the application and persuasive design in the form of the user's environmental impact, both negative and positive reinforcement, as given in [Relevant Theory, Annotated Bibliographies](https://github.com/deco3500-2019/muffinmadness/wiki/Relevant-Theory). At this stage, it was unclear how we were to implement the user's impact as calculating sustainability can be a tricky endeavour and our research suggests that there is no one perfect solution to calculate this, as given in [Relevant Theory, Annotated Bibliographies](https://github.com/deco3500-2019/muffinmadness/wiki/Relevant-Theory).
 
-- Recommended dishes: Recommendation for recipes according to users’ preferences.
+### Mealplan Page
+#### Design
+#### Justifications
 
-- Users to follow: View and follow the celebrities to see their meal plan.
-
-#### Meal plan page
 - Index diagram: Visualization of the sustainability and health level for all the meal. 
 
 - Each day’s meal plan : It shows the whole weekly meal plan. Changing recipe and adding to shopping cart functions can be done here as well.
-#### Recipe page
+
+### Recipe Page
+#### Design
+#### Justifications
+
 - Detailed information about each recipe
 - Cooking tutorial
 - Ingredient icons link to the “About the ingredient” page
-#### About the ingredients page
+
+### Food Literacy Page
+#### Design
+#### Justifications
+
  - Literacy about the ingredients
 
-### Testing
-### Results
+## Testing
+## Results
 We tested some main interactions and users' attitudes towards the application, intending to get feedback about the ease of use and rationality about the product. Afer testing, we summarized and analyzed all the operations and opions of the users, and dug out deeper insights as references for the prototype developing.
 
 # High-fidelity: Code Prototype
