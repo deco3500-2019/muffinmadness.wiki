@@ -1,6 +1,6 @@
 # Content
-- Annotated Bibliographies
-- Contexual Bibliographies
+- [Annotated Bibliographies](https://github.com/deco3500-2019/muffinmadness/wiki/Relevant-Theory#annotated-bibliographies)
+- [Contextual Bibliographies](https://github.com/deco3500-2019/muffinmadness/wiki/Relevant-Theory#contextual-bibliographies)
 
 # Annotated Bibliographies
 https://github.com/deco3500-2019/muffinmadness/blob/master/Bibliographies/Annotated/PG0204_FoodSustainability.pdf
