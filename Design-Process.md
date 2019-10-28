@@ -27,5 +27,7 @@ For our [High-Fidelity Prototype](https://github.com/deco3500-2019/muffinmadness
 Using the feedback gained from this prototype we suggest changes for [Future Work](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#established-requirements), these changes come in addition to certain elements mentioned in the scope of the [High-Fidelity Prototype's Scope](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#scope-1)
 
 To view the last version of the prototype go to: 
+
 https://muffin-madness.firebaseapp.com/
+
 It is best viewed on mobile device or through Developer Tools in Chrome
