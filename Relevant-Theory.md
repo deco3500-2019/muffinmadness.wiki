@@ -43,13 +43,13 @@ This paper looks into nutrition for the elderly, this gives us some valuable ins
 
 # Contextual Bibliographies
 ## [Jessica](https://github.com/deco3500-2019/muffinmadness/blob/master/Bibliographies/Contextual/Jiajia_A6.docx.pdf)
-This bibliography explores the use of social elements in different applications in different user groups. As of this point, we won't be adding dynamic social elements to our application but this is a solid foundation on which to build basic features.
+This bibliography explores the use of social elements in different applications in different user groups. For the purpose of the high-fidelity prototype, we won't be adding dynamic social elements to our application, but this is a solid foundation in terms of building basic social features in future prototypes.
 
 ## [Shaun](https://github.com/deco3500-2019/muffinmadness/blob/master/Bibliographies/Contextual/A6%20poster-Shuang%20Wiu.pdf)
 This bibliography largely focuses on how interviews are conducted in an attempt to learn from these papers and their methods to improve the results of our own user testing and interviews.
 
 ## [Sigurd](https://github.com/deco3500-2019/muffinmadness/blob/master/Bibliographies/Contextual/SOERENSEN_S_A6.pdf)
-This bibliography takes a look at different design considerations from different perspectives. The first perspective is the use of influencers, mainly the potential negative effects this can have on a system if used wrongfully by influencers or through the use of fake profiles (Coates). The second is the different barriers people have when it comes to eating sustainably (Ede et.al) guiding us with the help from our own user research. 
+This bibliography takes a look at different design considerations from different perspectives. The first perspective is the use of influencers, mainly the potential negative effects this can have on a system if used wrongfully by influencers or through the use of fake profiles, Coates _et al_. The second is the different barriers people have when it comes to eating sustainably, Ede _et al._ guiding us with the help from our own user research. 
 
 ## [Thomas](https://github.com/deco3500-2019/muffinmadness/blob/master/Bibliographies/Contextual/SALY_T_A6.pdf)
 This bibliography delves deeper into the use of persuasive design to modify behaviour. Although we don't plan to include many persuasive features these sources help us design basic persuasive features within our project. 
