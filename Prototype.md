@@ -37,7 +37,7 @@ Requirements considered in the design of the main page are as follows: 1, 3, 4, 
 In terms of reducing the mental effort required to use the application, we determined to use a card-based system, both to ensure similarity in terms of functionality to other well-known applications such as streaming websites and to make it feel natural to use a phone as it uses tap- and swipe gestures. Moreover, icons used have been picked to be easily recognisable, requiring little effort to understand what action it should perform. The design team tries to make the application look trustworthy through sleek professional design and the use of influencers as trusted sources of information.
 
 **Requirement 4:**
-As for correct and reliable information about healthy and sustainable food; this is something few API's can offer, particularly as calculating what sustainable food is can be rather difficult and can be different based on location and how available certain foods are. Therefore, we decided to use placeholders for this information, presenting it as reliable and correct information, but acknowledge that experts on sustainable and healthy food would have to be acquired to make this functionality as intended, as given in [Prototype, Annotated Bibliographies](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#annotated-bibliographies). One intended way of doing so is to have recognised chefs create basic sustainable and healthy recipes in combination with an algorithm that calculates these factors based on food availability.
+As for correct and reliable information about healthy and sustainable food; this is something few API's can offer, particularly as calculating what sustainable food is can be rather difficult and can be different based on location and how available certain foods are. Therefore, we decided to use placeholders for this information, presenting it as reliable and correct information, but acknowledge that experts on sustainable and healthy food would have to be acquired to make this function as intended, as given in [Prototype, Annotated Bibliographies](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#annotated-bibliographies). One intended way of doing so is to have recognised chefs create basic sustainable and healthy recipes in combination with an algorithm that calculates these factors based on food availability.
 
 **Requirement 5:**
 As for the paper prototype, personalised content has only been included as static assets. The personalisation on the home page comes through a user-centred daily meal plan, suggested meals based on influencers they follow as well as what ingredients they have planned to purchase and what they currently have in their house. Moreover, the status bar provides personalisation in terms of levels and the user's specific sustainable impact.
@@ -95,7 +95,7 @@ From our research, we found that there is a lack of food literacy, as given in [
 ## Testing & Results
 In terms of testing the low-fidelity prototype, the design team set out to understand whether the current prototype's functionality was well-received, whether users were confused by any interactions, and if users found the application desirable. Findings from our testing session suggest some issues in terms of navigating the application, however, this seems to be due to the state of the prototype, being paper-based, and not the functionality itself. Moreover, due to a lack of interactivity, several functions of this application seem to fall short, such as swiping cards. 
 
-For an in-depth read on the testing process and results, see the [User Research page](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#paper-prototype).
+For an in-depth read on the testing process and results, see the [User Research page](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#low-fidelity-paper-prototype).
 
 # Contextual Bibliographies
 From the contextual bibliographies, the main influences for the continued design of the high-fidelity prototype were Coates _et al._, looking into how influencers affected food habits of children and Ladwa _et al._ which explores persuasive design and the effects of using this in a technology context. With that said, most other sources in the contextual bibliographies will be considered in future work when the design reaches the point of implementing the persuasive design, functional units of measurements amongst others. [Read more](https://github.com/deco3500-2019/muffinmadness/wiki/Relevant-Theory#contextual-bibliographies) about contextual bibliographies here.
@@ -104,32 +104,36 @@ From the contextual bibliographies, the main influences for the continued design
 # High-fidelity: Code Prototype
 As for the high-fidelity prototype, due to our low-fidelity prototype findings suggesting a lack of functionality and interactivity, this prototype was created with more functionality in mind, as given in [Prototype, Low-fidelity: Paper Prototype, Testing & Results](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#testing--results). Therefore, the same pages were included in this iteration as in the last iteration, with a focus on populating the application with data to better give a sense of what the app is about and how it works, in addition to creating functionality for a fluid and obvious navigation of the application.
 
+![](https://github.com/deco3500-2019/muffinmadness/blob/master/hi-fi_prototype_images/Main_Page.PNG)![](https://github.com/deco3500-2019/muffinmadness/blob/master/hi-fi_prototype_images/Ingredient_Page.PNG)
+
 ## Scope
 This prototype is limited in terms of data as the design team had to create a placeholder API themselves based on online data, as the current API's we found were not sufficient. Therefore, the application is not scalable in its current format. Moreover, the application does not include functionality such as an inventory list or shopping cart, and therefore, also not recommended dishes based on the user's inventory and shopping cart which is an important aspect of the final concept. Also, the application will include some static or repeated elements as placeholders to give the users an understanding of what is to come, but without having to implement said features. These, amongst others, are the status bar and the search bar on top of the main page, and video content.
-
-![](https://github.com/deco3500-2019/muffinmadness/blob/master/hi-fi_prototype_images/Main_Page.PNG)
-
-![](https://github.com/deco3500-2019/muffinmadness/blob/master/hi-fi_prototype_images/Ingredient_Page.PNG)
 
 ## Design & Justifications
 ### Main page
 #### Design
+![](https://github.com/deco3500-2019/muffinmadness/blob/master/hi-fi_prototype_images/Main_Page_v2.PNG)
+The design of the main page is almost identical to the paper prototype, with a few exceptions being how the healthy- sustainable, cost and time information is being displayed as a single row rather than two columns and the addition of empty cards where the user can tap to add new recipes. Read more about the design considerations in [Prototype, Low-fidelity: Paper Prototype](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#low-fidelity-paper-prototype).
 
 #### Justifications
+Except for the two changes as listed above, justifications are equal to those of the [low-fidelity prototype](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#justifications). As for displaying the information in one row rather than two columns, this was merely a design choice made as it made more sense visually, as it takes up less vertical space on the card making the image behind more visible. In terms of empty cards and success cards, these were added to give users feedback on their actions based on the designers understanding of Human-computer interaction theory and its gulfs of execution and evaluation.
 
 ### Meal Plan Page
 #### Design
-
-#### Justifications
+![](https://github.com/deco3500-2019/muffinmadness/blob/master/hi-fi_prototype_images/Your_Mealplan.PNG)
+The meal plan page has no changes from the low-fidelity prototype, except for how information is displayed in the cards as described in the main page justifications above. Read more about the justifications from the [low-fidelity prototype](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#justifications-1).
 
 ### Recipe Page
 #### Design
-
-#### Justifications
+![](https://github.com/deco3500-2019/muffinmadness/blob/master/hi-fi_prototype_images/Recipe_Page.PNG)
+The recipe page, as with the meal plan page is also identical to the low-fidelity prototype, with the exception of some information showing on top of the video. This is due to technical limitations which the developers were unable to solve in time for the trade show and would have to be understood more closely why did not work as intended. Read more about justifications from the [low-fidelity prototype](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#justifications-2).
 
 ### Food Literacy Page
 #### Design
-
-#### Justifications
+![](https://github.com/deco3500-2019/muffinmadness/blob/master/hi-fi_prototype_images/Ingredient_Page.PNG)
+Except for a border and arrow not being present in the design of the food literacy page, it is identical to the low-fidelity prototype. The reason why this border and arrow was not included is visually grounded as the application looked more 'clean' without them. Read more about justifications from the [low-fidelity prototype](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#justifications-3).
 
 ## Testing & Results
+When testing the high-fidelity prototype, the team set out to understand whether users found the application to work as the designers intended, if any features were missing, if the application could help users change their habits and if it was desirable. From this, findings suggested that some icons and interactions were still not understood or found, but also that the application seemed well received.
+
+For an in-depth read on the testing process and results, see the [User Research page](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#high-fidelity-code-prototype). 
