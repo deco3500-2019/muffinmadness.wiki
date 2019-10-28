@@ -8,10 +8,8 @@
 ## Annotated Bibliographies
 From the [annotated bibliographies](https://github.com/deco3500-2019/muffinmadness/wiki/Relevant-Theory#annotated-bibliographies), some resources influenced the design of our prototype more so than other ones. First and foremost, Aydin _et al._ paper on food management behavioural change through persuasive design gave us insight into the effectiveness of using a gamified and persuasive design aspect in our solution. Secondly, Bohner _et al._ aligned with many findings from our preliminary research, which led to this paper influencing our design in terms of considering elements such as accessibility and convenience. Third, Masset _et al._ gave us insight into the complexity of calculating the sustainability of foods, leading to the team acknowledging this as a limitation of our project and that we would have to seek outside experts to find a suitable solution to this issue. [Read more](https://github.com/deco3500-2019/muffinmadness/wiki/Relevant-Theory#annotated-bibliographies).
 
-## User research
-https://github.com/deco3500-2019/muffinmadness/wiki/User-Research
-
-// more to come...
+## Preliminary User research
+Through our preliminary research, we set out to explore peoples' eating habits, their barriers to eating sustainable and healthy food, and what motivations they have for eating more sustainable and healthy. Findings were organised using affinity diagrams where certain themes emerged that have been used to steer the development of both prototypes in this project. From these themes, a set of requirements were established of which were to inform the design of the first prototype, the low-fidelity paper prototype.[Read more](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#prelimenary-research) about the preliminary research here, or [read more](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#established-requirements) about the established requirements here.
 
 ## Proposal
 From the team's annotated bibliographies and preliminary user research, [a project proposal](https://github.com/deco3500-2019/muffinmadness/wiki/Proposal) was devised, detailing the problem space, design concept and plan of work. 
@@ -100,10 +98,34 @@ In terms of testing the low-fidelity prototype, the design team set out to under
 For an in-depth read on the testing process and results, see the [User Research page](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#paper-prototype).
 
 # Contextual Bibliographies
-https://github.com/deco3500-2019/muffinmadness/wiki/Relevant-Theory#contextual-bibliographies
+From the contextual bibliographies, the main influences for the continued design of the high-fidelity prototype were Coates _et al._, looking into how influencers affected food habits of children and Ladwa _et al._ which explores persuasive design and the effects of using this in a technology context. With that said, most other sources in the contextual bibliographies will be considered in future work when the design reaches the point of implementing the persuasive design, functional units of measurements amongst others. [Read more](https://github.com/deco3500-2019/muffinmadness/wiki/Relevant-Theory#contextual-bibliographies) about contextual bibliographies here.
+
 
 # High-fidelity: Code Prototype
+As for the high-fidelity prototype, due to our low-fidelity prototype findings suggesting a lack of functionality and interactivity, this prototype was created with more functionality in mind, as given in [Prototype, Low-fidelity: Paper Prototype, Testing & Results](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#testing--results). Therefore, the same pages were included in this iteration as in the last iteration, with a focus on populating the application with data to better give a sense of what the app is about and how it works, in addition to creating functionality for a fluid and obvious navigation of the application.
+
 ## Scope
-## Creation
-## Testing
-## Result
+This prototype is limited in terms of data as the design team had to create a placeholder API themselves based on online data, as the current API's we found were not sufficient. Therefore, the application is not scalable in its current format. Moreover, the application does not include functionality such as an inventory list or shopping cart, and therefore, also not recommended dishes based on the user's inventory and shopping cart which is an important aspect of the final concept. Also, the application will include some static or repeated elements as placeholders to give the users an understanding of what is to come, but without having to implement said features. These, amongst others, are the status bar and the search bar on top of the main page, and video content.
+
+## Design & Justifications
+### Main page
+#### Design
+
+#### Justifications
+
+### Meal Plan Page
+#### Design
+
+#### Justifications
+
+### Recipe Page
+#### Design
+
+#### Justifications
+
+### Food Literacy Page
+#### Design
+
+#### Justifications
+
+## Testing & Results
