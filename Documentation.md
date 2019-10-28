@@ -77,18 +77,4 @@ Our application is designed for all groups that want to plan the diets in a sust
 Due to the ethical restriction provided by the university, we are focusing our research on students located on the UQ St Lucia campus, mainly on those who either cook their own dinners or have the potential to do so.  
 
 # Prototypes
-
-
-## Final Prototype
-
-### Aims
-
-
-### Scope
-(Write about the scope, what has been  added and why what has been left out and why.)
-
-### Protocol
-
-### Prototype
-
-### Results
+During the development of this project, we developed two prototypes, one [Low-Fidelity Prototype](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#low-fidelity-paper-prototype) and one [High-Fidelity Prototype](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#high-fidelity-code-prototype). The Low-Fidelity Prototype was created based on the [Previous Work](https://github.com/deco3500-2019/muffinmadness/wiki/Relevant-Theory#annotated-bibliographies) done within the field and our own [User Research](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#prelimenary-research). From this we [Established Requirements](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#established-requirements) and used those as a guideline to create the first prototype. The High-Fidelity Prototype was created based on these same requirements and the feedback we received on after the [Testing of the Low-Fidelity Prototype](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#low-fidelity-paper-prototype). Lastly we suggest future work based on the results from the [Testing of the High-Fidelity Prototype](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#high-fidelity-code-prototype) and also suggest that the [Scope](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#scope-1) should be bigger for the next stage to include addition features that were not needed at this stage.
