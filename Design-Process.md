@@ -1,4 +1,7 @@
-# Process Outline
+# Content
+- [Pre-Prototype](https://github.com/deco3500-2019/muffinmadness/wiki/Design-Process#pre-prototype)
+- [Prototyping](https://github.com/deco3500-2019/muffinmadness/wiki/Design-Process#prototyping)
+
 # Pre-Prototype
 ## Previous Works
 Through the creation of two [Annotated Bibliographies](https://github.com/deco3500-2019/muffinmadness/wiki/Relevant-Theory#annotated-bibliographies), we gained insights into the current state of research within the field, what we could draw on and where there was lacking research or failures that we could focus on. 
