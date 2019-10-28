@@ -6,9 +6,7 @@
 
 # Annotated Bibliographies & Pre-Prototype User Research
 ## Annotated Bibliographies
-https://github.com/deco3500-2019/muffinmadness/wiki/Relevant-Theory#annotated-bibliographies
-
-// more to come...
+From the [annotated bibliographies](https://github.com/deco3500-2019/muffinmadness/wiki/Relevant-Theory#annotated-bibliographies), some resources influenced the design of our prototype more so than other ones. First and foremost, Aydin _et al._ paper on food management behavioural change through persuasive design gave us insight into the effectiveness of using a gamified and persuasive design aspect in our solution. Secondly, Bohner _et al._ aligned with many findings from our preliminary research, which led to this paper influencing our design in terms of considering elements such as accessibility and convenience. Third, Masset _et al._ gave us insight into the complexity of calculating the sustainability of foods, leading to the team acknowledging this as a limitation of our project and that we would have to seek outside experts to find a suitable solution to this issue. [Read more](https://github.com/deco3500-2019/muffinmadness/wiki/Relevant-Theory#annotated-bibliographies).
 
 ## User research
 https://github.com/deco3500-2019/muffinmadness/wiki/User-Research
@@ -32,7 +30,7 @@ In terms of scope, the paper prototype was set to test whether the design team's
 ### Main page
 #### Design
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/Low-fi%20prototype/IMG_20191027_124033.jpg)
-The design of the main page consists of three unique elements, the status bar, the search bar and various card types. Whereas the status bar hints towards a gamified element with experience and the user's sustainable impact, the search bar and cards work in tandem to display meals, meal plans and influencers to follow.
+The design of the main page consists of three unique elements, the status bar, the search bar and various card types. Whereas the status bar hints towards a gamified element with experience and the user's sustainable impact, the search bar and cards work in tandem to display meals, meal plans and influencers to follow. In terms of convenience and accessibility as influenced by Bohner _et al._, as given in [Prototype, Annotated Bibliographies](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#annotated-bibliographies), this has been considered in the information displayed and readily available recipes that already are sustainable and nutritious.
 
 #### Justifications
 Requirements considered in the design of the main page are as follows: 1, 3, 4, 5, and 11. A list of all established requirements can be viewed by following this link: [User Research, Established Requirements](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#established-requirements).
@@ -41,7 +39,7 @@ Requirements considered in the design of the main page are as follows: 1, 3, 4, 
 In terms of reducing the mental effort required to use the application, we determined to use a card-based system, both to ensure similarity in terms of functionality to other well-known applications such as streaming websites and to make it feel natural to use a phone as it uses tap- and swipe gestures. Moreover, icons used have been picked to be easily recognisable, requiring little effort to understand what action it should perform. The design team tries to make the application look trustworthy through sleek professional design and the use of influencers as trusted sources of information.
 
 **Requirement 4:**
-As for correct and reliable information about healthy and sustainable food; this is something few API's can offer, particularly as calculating what sustainable food is can be rather difficult and can be different based on location and how available certain foods are. Therefore, we decided to use placeholders for this information, presenting it as reliable and correct information, but acknowledge that experts on sustainable and healthy food would have to be acquired to make this functionality as intended. One intended way of doing so is to have recognised chefs create basic sustainable and healthy recipes in combination with an algorithm that calculates these factors based on food availability.
+As for correct and reliable information about healthy and sustainable food; this is something few API's can offer, particularly as calculating what sustainable food is can be rather difficult and can be different based on location and how available certain foods are. Therefore, we decided to use placeholders for this information, presenting it as reliable and correct information, but acknowledge that experts on sustainable and healthy food would have to be acquired to make this functionality as intended, as given in [Prototype, Annotated Bibliographies](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#annotated-bibliographies). One intended way of doing so is to have recognised chefs create basic sustainable and healthy recipes in combination with an algorithm that calculates these factors based on food availability.
 
 **Requirement 5:**
 As for the paper prototype, personalised content has only been included as static assets. The personalisation on the home page comes through a user-centred daily meal plan, suggested meals based on influencers they follow as well as what ingredients they have planned to purchase and what they currently have in their house. Moreover, the status bar provides personalisation in terms of levels and the user's specific sustainable impact.
@@ -96,11 +94,13 @@ As explained above, the video, text and images provide the user with accurate an
 **Requirement 6:**
 From our research, we found that there is a lack of food literacy, as given in [User Research, Knowledge](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#knowledge). This has been dealt with through teaching users about food in two different ways, on a dish level and on an ingredient level.
 
-## Testing
-## Results
-We tested some main interactions and users' attitudes towards the application, intending to get feedback about the ease of use and rationality about the product. Afer testing, we summarized and analyzed all the operations and opions of the users, and dug out deeper insights as references for the prototype developing.
+## Testing & Results
+In terms of testing the low-fidelity prototype, the design team set out to understand whether the current prototype's functionality was well-received, whether users were confused by any interactions, and if users found the application desirable. Findings from our testing session suggest some issues in terms of navigating the application, however, this seems to be due to the state of the prototype, being paper-based, and not the functionality itself. Moreover, due to a lack of interactivity, several functions of this application seem to fall short, such as swiping cards. 
+
+For an in-depth read on the testing process and results, see the [User Research page](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#paper-prototype).
 
 # Contextual Bibliographies
+https://github.com/deco3500-2019/muffinmadness/wiki/Relevant-Theory#contextual-bibliographies
 
 # High-fidelity: Code Prototype
 ## Scope
