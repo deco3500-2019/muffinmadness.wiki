@@ -113,6 +113,7 @@ This prototype is limited in terms of data as the design team had to create a pl
 ### Main page
 #### Design
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/hi-fi_prototype_images/Main_Page_v2.PNG)
+
 The design of the main page is almost identical to the paper prototype, with a few exceptions being how the healthy- sustainable, cost and time information is being displayed as a single row rather than two columns and the addition of empty cards where the user can tap to add new recipes. Read more about the design considerations in [Prototype, Low-fidelity: Paper Prototype](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#low-fidelity-paper-prototype).
 
 #### Justifications
@@ -121,16 +122,19 @@ Except for the two changes as listed above, justifications are equal to those of
 ### Meal Plan Page
 #### Design
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/hi-fi_prototype_images/Your_Mealplan.PNG)
+
 The meal plan page has no changes from the low-fidelity prototype, except for how information is displayed in the cards as described in the main page justifications above. Read more about the justifications from the [low-fidelity prototype](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#justifications-1).
 
 ### Recipe Page
 #### Design
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/hi-fi_prototype_images/Recipe_Page.PNG)
+
 The recipe page, as with the meal plan page is also identical to the low-fidelity prototype, with the exception of some information showing on top of the video. This is due to technical limitations which the developers were unable to solve in time for the trade show and would have to be understood more closely why did not work as intended. Read more about justifications from the [low-fidelity prototype](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#justifications-2).
 
 ### Food Literacy Page
 #### Design
 ![](https://github.com/deco3500-2019/muffinmadness/blob/master/hi-fi_prototype_images/Ingredient_Page.PNG)
+
 Except for a border and arrow not being present in the design of the food literacy page, it is identical to the low-fidelity prototype. The reason why this border and arrow was not included is visually grounded as the application looked more 'clean' without them. Read more about justifications from the [low-fidelity prototype](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#justifications-3).
 
 ## Testing & Results
