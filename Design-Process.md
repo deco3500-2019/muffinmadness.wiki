@@ -20,7 +20,7 @@ For our [Low-Fidelity Prototype](https://github.com/deco3500-2019/muffinmadness/
 Using this feedback we decided and designed [Necessary Changes](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#justifications-leading-up-to-high-fidelity-prototype) for the high-fidelity prototype.
 
 ## Hi-Fi Prototype
-![High-Fidelity Prototype](https://github.com/deco3500-2019/muffinmadness/blob/master/hi-fi_prototype_images/Main_Page.PNG?raw=true)![High-Fidelity Prototype](https://github.com/deco3500-2019/muffinmadness/blob/master/hi-fi_prototype_images/Your_Mealplan.PNG?raw=true)
+![High-Fidelity Prototype](https://github.com/deco3500-2019/muffinmadness/blob/master/hi-fi_prototype_images/Main_Page.PNG?raw=true)     ![High-Fidelity Prototype](https://github.com/deco3500-2019/muffinmadness/blob/master/hi-fi_prototype_images/Your_Mealplan.PNG?raw=true)
 
 For our [High-Fidelity Prototype](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#high-fidelity-code-prototype), we created a website to simulate a mobile application using Vue.js., although not all functionality will be included here, there is enough for the user to get a proper feel for the application as most of the features are either be present or simulated. 
 
