@@ -285,10 +285,10 @@ This section looks into our second prototype user testing session using the high
 **EvaluationID:** User Test 002
 
 **Aims:**
-Find what parts of the prototype are functioning as intended
-Find whether users find some features missing or lacking
-Find whether users believe the application could change their behaviour
-Find whether the application (in its current form) is desirable
+- Find what parts of the prototype are functioning as intended
+- Find whether users find some features missing or lacking
+- Find whether users believe the application could change their behaviour
+- Find whether the application (in its current form) is desirable
 
 **Dates:** 08.October to 13. October 2019
 **Creator:** Team Muffin Madness
