@@ -217,26 +217,65 @@ Before I leave I would like to remind you that this prototype session is complet
 Thank you for your time and have a pleasant day!
 
 #### Results
+Task 1 (Change out today's breakfast): Most Participants understood this functionality and finished the task within a couple of seconds.
+
+Task 2 (Go into today’s lunch recipe and see what you need to do to make the meal): Most participants were able to navigate to the lunch menu, however, some were not aware that they could scroll sideways on the application so it took them a little time to complete this task. Due to the fact that these type of scroll functions are quite common we assume that the confusion comes mostly from the fact that it is a paper prototype and that the sideways scroll function was not presented properly
+
+Task 3 (Review your meal plan for this week): Due to the design of the paper prototype user were confused that the buttons located on the cardboard phone were buttons on the phone itself not the screen and were therefore unable to move to the meal menu until told that the buttons on the bottom were in fact not a part of the phone but a part of the application. Once they knew this, they had no problem navigating to the meal plan page
+
+Task 4 (Find out more information about the different ingredients in today’s dinner): Most users had difficulty locating the ingredients in the recipe page, however, when told the squares in the page were images of the different ingredients they quickly understood that they could be clickable.
+
+**Questions:**
+
+Question 1 (In your opinion what services/features does this application provide?): Most participants said they understood what the application provided, most it provided a way to organize your meals and improve your health, however, most did not include anything about sustainability.
+
+Question 2 (Did you find the application easy to use?): Here the users stated that they did find the application easy to use, however, based on their actions in previous task this may not be true.
+
+Question 3 (Did you at any point feel confused or lost?): The participants give a variety of points of confusion, based on earlier observations these may be connected to the paper prototype’s design.
+
+Question 4 (Do you think a system like this would make it easier for you to plan your meals?): The users think that the application could help them but we failed to find out why, which diminished the value of the answer.
+
+Question 5 (Do think this application could motivate you to eat healthier and more sustainable?): Seemingly there is a divide between people that don’t care and those who think it is better to have a plan than non at all.
+ 
+Question 6 (Do you think you would use this application if it were to be released?): Again a divide here, the willingness to use the application seems to be linked to whether they care about healthy and sustainable eating, not the applications functionality.
+
+
+**General feedback**
+- One row for each meal type (breakfast, lunch, dinner..)
+- Personalize recipes for each person
+- Make it more clear how to get to the ingredients page
+- More specific diagrams by scrolling sideways on the diagram
+- Motivations for eating healthy and sustainable, e.g. a prize when you reach a certain lvl
+- More useful for middle-aged population, adults
+- Share recipes and healthy level (user lvl)
+
+**Suggestions**
+- Change landscape view to portrait view: Changing ‘Breakfast, Lunch and Dinner' section to a vertical juxtaposition and the recommended plan to a horizontal slide mode, that will be easier to understand for me.
+- Add separate data graphs: when sliding the total number of indicators horizontally, individual graphs can be displayed (e.g., separate calorie index, cost index, etc.)
+- Personal page: add some functions to the personal page.
+- Lack of motivation: Rank each program, and when the user reaches a certain level, he or she gets some type of reward.
 
 
 #### Justifications leading up to High-fidelity Prototype
-Users might be confused as this is a paper prototype and this functionality requires a lot of interactivity and system feedback. Visual cues should be added to guide the user towards their next action.
+Task 1 (Change out today's breakfast): A lot of confusion on this task might be due to it being a paper prototype. Colours on the various buttons and a reactive application would give the users hints towards what is expected of them.
 
-Changing the wording to “recommended meal plans” instead of “meal plans” might solve some of the confusion. Making the meal plan page button more apparent may also prove to help users understand the difference.
+Task 2 (Go into today’s lunch recipe and see what you need to do to make the meal): Users might be confused as this is a paper prototype and this functionality requires a lot of interactivity and system feedback. Visual cues should be added to guide the user towards their next action.
 
-The visuals of the paper prototype does not make it apparent enough that they are interactive and could be clicked, this needs to be fixed.
+Task 3 (Review your meal plan for this week): Changing the wording to “recommended meal plans” instead of “meal plans” might solve some of the confusion. Making the meal plan page button more apparent may also prove to help users understand the difference.
 
-There was only one mention of sustainability, did not know what sustainable means. Make it more clear what sustainable and healthy food is when they download the app.
+Task 4 (Find out more information about the different ingredients in today’s dinner): The visuals of the paper prototype does not make it apparent enough that they are interactive and could be clicked, this needs to be fixed.
 
-Based on the previous tasks the users did not find it easy to use even if they say so here. They understood some functionality but not the flow of the application. Further testing is needed.
+Question 1 (In your opinion what services/features does this application provide?): There was only one mention of sustainability, did not know what sustainable means. Make it more clear what sustainable and healthy food is when they download the app.
 
-There is a lot of confusion around how to navigate the application and how to change out the meal. Further testing into navigation is needed.
+Question 2 (Did you find the application easy to use?): Based on the previous tasks the participants did not find it easy to use even if they say so here. They understood some functionality but not the flow of the application. Further testing is needed.
 
-This question should have tried to identify the “why” behind the user’s answers as it did not provide a lot of background.
+Question 3 (Did you at any point feel confused or lost?): There is a lot of confusion around how to navigate the application and how to change out the meal. Further testing into navigation is needed.
 
-Seemingly there is a divide between people that don’t care and those who think it is better to have a plan than non at all.
+Question 4 (Do you think a system like this would make it easier for you to plan your meals?): This question should have tried to identify the “why” behind the user’s answers as it did not provide a lot of background.
 
-Apparently many users did not care about eating healthy. This may be cause the user’s were from the wrong target audience or because the app did not solve their problem. Further testing is required.
+Question 5 (Do think this application could motivate you to eat healthier and more sustainable?): People and bound to have different priorities, this application does not aim to convince people that don’t want to change but rather help those that do.
+ 
+Question 6 (Do you think you would use this application if it were to be released?): Apparently many users did not care about eating healthy. This may be cause the user’s were from the wrong target audience or because the app did not solve their problem. Further testing is required.
 
 
 ### High-fidelity: Code Prototype
