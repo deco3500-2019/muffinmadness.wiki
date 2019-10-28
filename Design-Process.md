@@ -25,3 +25,7 @@ Using this feedback we decided and designed [Necessary Changes](https://github.c
 For our [High-Fidelity Prototype](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#high-fidelity-code-prototype), we created a website to simulate a mobile application using Vue.js., although not all functionality will be included here, there is enough for the user to get a proper feel for the application as most of the features are either be present or simulated. 
 
 Using the feedback gained from this prototype we suggest changes for [Future Work](https://github.com/deco3500-2019/muffinmadness/wiki/User-Research#established-requirements), these changes come in addition to certain elements mentioned in the scope of the [High-Fidelity Prototype's Scope](https://github.com/deco3500-2019/muffinmadness/wiki/Prototype#scope-1)
+
+To view the last version of the prototype go to: 
+https://muffin-madness.firebaseapp.com/
+It is best viewed on mobile device or through Developer Tools in Chrome
