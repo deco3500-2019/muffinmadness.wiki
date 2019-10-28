@@ -107,6 +107,10 @@ As for the high-fidelity prototype, due to our low-fidelity prototype findings s
 ## Scope
 This prototype is limited in terms of data as the design team had to create a placeholder API themselves based on online data, as the current API's we found were not sufficient. Therefore, the application is not scalable in its current format. Moreover, the application does not include functionality such as an inventory list or shopping cart, and therefore, also not recommended dishes based on the user's inventory and shopping cart which is an important aspect of the final concept. Also, the application will include some static or repeated elements as placeholders to give the users an understanding of what is to come, but without having to implement said features. These, amongst others, are the status bar and the search bar on top of the main page, and video content.
 
+![](https://github.com/deco3500-2019/muffinmadness/blob/master/hi-fi_prototype_images/Main_Page.PNG)
+
+![](https://github.com/deco3500-2019/muffinmadness/blob/master/hi-fi_prototype_images/Ingredient_Page.PNG)
+
 ## Design & Justifications
 ### Main page
 #### Design
